@@ -366,6 +366,40 @@
       }
     },
     {
+      "id": "spinoza-inclusion",
+      "title": "伦理学·第一部（概念涉及和属性包含）",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913），页面版本 248479",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "延伸",
+      "location": "定义 3、4、6，公理 5，命题 2 证明与命题 11 第一段 Aliter 的同本性支",
+      "question": "若把一方有另一方的全部属性读成概念涉及，这条解释能否排除 I.2 的部分重合？加上 D6 的充分性后，在 I.11 又能推出什么？",
+      "test": "让两个实体各有专属属性并共享另一项，第三个实体只保留专属属性。再把同一解释带回神包含一切本质属性的情形，最后撤去从属性包含到概念涉及的规则。",
+      "terms": [
+        "概念涉及",
+        "属性包含",
+        "共同内容",
+        "同本性"
+      ],
+      "stage": "formal",
+      "case": "S11",
+      "study": "studies/spinoza-s11.md",
+      "verdict": "读者追问",
+      "summary": "概念涉及若按整张属性表的包含来读，两个互不涉及的实体仍能部分重合。D6 的充分性另给了整表包含，若互不涉及也适用于未实现的实体候选，则同一读法可以补足 I.11 的同本性支。",
+      "proofs": {
+        "LeanPhi/Spinoza/Inclusion.lean": [
+          "secondIffWhole",
+          "presentFromCoverage",
+          "profileAtFull",
+          "control",
+          "isolated",
+          "privateTag",
+          "overlapWithoutInvolvement",
+          "coverageWithoutInvolvement"
+        ]
+      }
+    },
+    {
       "id": "spinoza-chain-content",
       "title": "伦理学·第一部（整数链与共同内容）",
       "author": "斯宾诺莎",
