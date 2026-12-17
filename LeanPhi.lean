@@ -8,6 +8,8 @@ import LeanPhi.Mozi.JianaiOrder
 import LeanPhi.Mozi.JianaiBattle
 import LeanPhi.Mozi.JianaiEase
 import LeanPhi.Mozi.JianaiParents
+import LeanPhi.Mozi.Daqu
+import LeanPhi.Mozi.DaquNecessity
 import LeanPhi.Spinoza.E1P1
 import LeanPhi.Spinoza.E1P02_08
 import LeanPhi.Spinoza.E1Tests
@@ -37,6 +39,8 @@ import LeanPhi.Aristotle.Wall
 import LeanPhi.Aristotle.ExplanationDenial
 import LeanPhi.Aristotle.CauseExtent
 import LeanPhi.Aristotle.Planets
+import LeanPhi.Aristotle.Endoxa
+import LeanPhi.Aristotle.Consequent
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito
