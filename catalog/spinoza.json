@@ -317,6 +317,55 @@
       }
     },
     {
+      "id": "spinoza-obstruction",
+      "title": "伦理学·第一部（命题十一第一段另证的外因）",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913），页面版本 248479",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "延伸",
+      "location": "命题 11 第一段 Aliter 从外因到同本性支，对读定义 6 说明、命题 2、5、10 附释及 14 的证明",
+      "argument": {
+        "premises": [
+          "假如阻碍来自神的本性之外，理由就须在另一实体中。",
+          "设有一个与神同本性的实体。"
+        ],
+        "conclusion": "这样就已经承认有神存在。"
+      },
+      "question": "若同本性指共享一项属性，能从该实体存在推出已有符合神的完整描述者吗？若要求全部属性相同，异本性支还能使用 I.2 吗？",
+      "test": "固定一个只有属性 0 的在场实体和一个具有每项属性却未在场的候选描述。分别检查同情境的 I.5、I.2 的两种前件以及完整属性清单的转移。",
+      "terms": [
+        "同本性",
+        "外因",
+        "共享属性",
+        "绝对无限"
+      ],
+      "stage": "formal",
+      "case": "S10",
+      "study": "studies/spinoza-s10.md",
+      "verdict": "不能推出",
+      "summary": "若同本性只要求共享一项属性，I.5 只管共存者，则在场实体可以与神共享属性，却没有在场者符合完整 D6。若 I.2 以任一项不同为前件，在属性归属稳定时可推出清单转移，原例失效。沿用 S04 的模型。",
+      "proofs": {
+        "LeanPhi/Spinoza/Obstruction.lean": [
+          "shares",
+          "byProfile",
+          "withWhole",
+          "wholeFromSecond",
+          "presentIffIdentical",
+          "noOutside",
+          "byCases",
+          "control",
+          "partialOverlap",
+          "failsBroadSecond",
+          "noPartition",
+          "removalIff",
+          "twoTargets"
+        ],
+        "LeanPhi/Spinoza/AliterPower.lean": [
+          "countermodel"
+        ]
+      }
+    },
+    {
       "id": "spinoza-chain-content",
       "title": "伦理学·第一部（整数链与共同内容）",
       "author": "斯宾诺莎",

@@ -25,6 +25,7 @@
 | [S07](studies/argument-audit.md) | I.25 正证明引的方向与该步所需方向不同 | I.25 附释借助 I.16 的说明是否给出独立证据？ |
 | [S08](studies/spinoza-effect-gap.md) | 保留 Joint 的 I.1–35 仍有无结果者，对照 [S06](studies/spinoza-s06.md) 的加强模型 | I.16 证明中由定义推出的性质可否算作 I.36 的结果？ |
 | [S09](studies/spinoza-idea-order.md) | II.7 明引给出前向对应，逆向有三对象反例 | 附释中同一物的两种表达能否独立排除额外依赖？ |
+| [S10](#s10) | I.11 第一段另证中，共享一项属性未必足以承认有神 | I.2 能否独立排除两实体的属性部分重合？ |
 | [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
 | [A05](LIBRARY.md#aristotle-wall) | 《后分析篇》I.13，待查从有动物不呼吸到排除严格原因的一步 | 哪一种原因要求凡具此性者都有此结果？与“墙不呼吸”的第二格证明分开 |
 | [A04](studies/aristotle-virtue-aim.md) | 《尼各马可伦理学》II.6，两项程度比较没有限定德性的目标 | “更精确”是否已经限定同一种目标？查 1106b16 起的另一组理由 |
@@ -93,7 +94,13 @@
 
 ## S04　I.11 的两段另证还用了什么？（已机验，待独立复核）
 
-对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)、[首证重构](studies/spinoza-e1p09-16.md)和[两段另证的检验](studies/spinoza-s04.md)。第一段对不存在的理由另有要求。第二段按 D2 读“有限”时有一个仅在自身种类中无限的反例。下一步核对 I.11 附释的能力比较能否独立排除这个实体，或核查第一段如何借 I.2 排除外部阻碍。
+对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)、[首证重构](studies/spinoza-e1p09-16.md)和[两段另证的检验](studies/spinoza-s04.md)。第一段对不存在的理由另有要求，外因一支见 [S10](#s10)。第二段按 D2 读“有限”时有一个仅在自身种类中无限的反例。下一步核对 I.11 附释的能力比较能否独立排除这个实体。
+
+<a id="s10"></a>
+
+## S10　I.11 同本性为何足以承认有神？（已机验，待独立复核）
+
+对照[第一段另证的外因支](studies/spinoza-s10.md)与 [I.2 的两个前件](studies/spinoza-e1p02-08.md)。只用 I.2 明引的 D3，能否从一项属性不同推出不共享任何属性？保留一方有 0，另一方有 0 和 1 的检验情境，并说明哪些前提允许或排除它。勿借用已经明引 I.11 的 I.14。
 
 <a id="s05"></a>
 

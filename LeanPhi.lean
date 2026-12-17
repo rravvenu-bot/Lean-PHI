@@ -11,6 +11,7 @@ import LeanPhi.Spinoza.E1Tests
 import LeanPhi.Spinoza.E1P09_16
 import LeanPhi.Spinoza.AliterReasons
 import LeanPhi.Spinoza.AliterPower
+import LeanPhi.Spinoza.Obstruction
 import LeanPhi.Spinoza.E1P17_26
 import LeanPhi.Spinoza.E1P27_36
 import LeanPhi.Spinoza.E1Links
