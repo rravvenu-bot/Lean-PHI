@@ -28,7 +28,7 @@
 
 ## [《神学政治论》](https://la.wikisource.org/w/index.php?title=Tractatus_theologico-politicus&oldid=272504)
 
-维基文库总目标明 Gebhardt 本。章号链接到各章的固定修订页。按正文序言和二十章读。第十七章末的注释 38 有待补标记，本次不依赖该注缺文。
+维基文库总目标明 Gebhardt 本。章号链接到各章的固定修订页。按正文序言和二十章读。第十七章末的注释 38 有待补标记，本表不依赖该注缺文。后续[补注 1–39 逐条初读](spinoza-notes-reading.md)对照英译页 582–583 另查了第 38 注余文。
 
 | 章 | 论证 | 检验 |
 | --- | --- | --- |

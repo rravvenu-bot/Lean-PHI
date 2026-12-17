@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 39 · **机验反例** 39 · **未经证明的隐含前提** 21
+**可定位的论证缺口** 42 · **机验反例** 39 · **未经证明的隐含前提** 21
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -351,13 +351,34 @@
 - 论证缺口　即便接受能力不等，仍可让两人都能胜任并各有实际有效的一票。没有先例并未给出在任一制度下都必然从属的根据。
 - 范围　文本分析，未机验。只查实际共同决定的可能性。前半的否定后件推断可以保留。历史概括仅作让步，末段能否不损害和平另查。
 
+### 斯宾诺莎《笛卡尔哲学原理·第二部》 · II.23 明引 II.14，由物体孤立考察时的保持推到受迫时的最小改变
+
+无外力时保持同一状态，所以在被迫变化时总发生可能的最小变化。　[原文](<https://www.iliesi.cnr.it/spinoza/principia/principia_xhtml.html#211>) · [笔记](studies/spinoza-s19.md) · [单元](#spinoza-least-change)（待形式化）
+
+- 论证缺口　存在同样保持无外因状态、受迫时却选择较大许可变化的规则。保持条件没有决定选择次序。
+- 范围　文本分析，未机验。限于 II.23 明引的 II.14，按无外因的惯性读保持。若最大限度保持已经进入定义，需重查所比较的量。此处检验几何重述的证明。
+
+### 斯宾诺莎《形而上学思想·第二部》 · 《形而上学思想》II.2，对照《笛卡尔哲学原理》I.11，页 253、169
+
+由全知者必须相互认识和对方是观念真理的根据，推出双方各自的完善部分来自对方。　[原文](<https://www.iliesi.cnr.it/spinoza/cogitata/cogitata_xhtml.html#253>) · [笔记](studies/spinoza-s20.md) · [单元](#spinoza-intellect-cause)（待形式化）
+
+- 论证缺口　两者可以互相认识，判断的真由对象奠定，而各自认识活动和能力都出于自身。须另证两种依赖相同。
+- 范围　文本分析，未机验。附录 II.2 和正书 I.11 共计一次。若把真理根据本身算作获得理智完善的来源，区分两种关系的例子须撤回。
+
+### 斯宾诺莎《书信集·致胡德》 · 第 34 封致胡德，二十人例后由总数转到每个成员
+
+某类中恰有这么多个体的外部理由，必然也是每个成员各自存在的外因。　[原文](<https://spinozaweb.org/letters/58>) · [笔记](studies/spinoza-s23.md) · [单元](#spinoza-number)（待形式化）
+
+- 论证缺口　一个自存者始终在场，外因决定是否再产生同类。外因改变总数而不产生第一位成员。
+- 范围　文本分析，未机验。只查信中对复数者的一般概括。数目的外因按能决定总数解释，同类资格不预设个别存在根据相同。未构造多个神。
+
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1347 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1356 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1285 · **待形式化** 7 · **待独立复核** 55 · **已复核** 0
+**待校读** 1285 · **待形式化** 16 · **待独立复核** 55 · **已复核** 0
 
-**原文、译本或选集** 1204 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1213 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -373,7 +394,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 161 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 151 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 160 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -526,7 +547,7 @@
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
 | [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 7 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
-| [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 18 | 11 |
+| [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics)、[《笛卡尔哲学原理》](#spinoza-least-change)、[《形而上学思想》](#spinoza-intellect-cause)、[《神、人及其幸福简论》](#spinoza-devil)、[《希伯来语语法纲要》](#spinoza-grammar)、[《书信集》](#spinoza-number) | 27 | 11 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
@@ -1101,6 +1122,227 @@
 **不能推出**　在 Joint 的开篇条件和 I.1–35 下，每物都有前因且同一方式下有别的结果，仍可能没有从自身出发的正长度因果路径。有限端点和间接无限样态均见证此事。
 
 [研读笔记](studies/spinoza-effect-gap.md) · [firstStep / through35 / allExpress / incoming / noPath / obstruction / countermodel](LeanPhi/Spinoza/EffectGap.lean)
+
+<a id="spinoza-least-change"></a>
+
+### S19 《笛卡尔哲学原理·第二部》
+
+`spinoza-least-change` · 核心 · **待形式化**
+
+斯宾诺莎 · [ILIESI · ATSS，Gebhardt 编《全集》第一卷，1972 年重印本](<https://www.iliesi.cnr.it/spinoza/principia/principia_xhtml.html#211>) · II.23 的证明，回引 II.14，对照 II.19–22、II.24–30
+
+**待核原文推断（节述）**
+
+- P1　一个简单而未分的事物，单独就其自身考察，总尽其所能保持同一状态。
+- P2　现在只看物体的样态确实被迫改变的场合。
+- C　实际发生的变化总是该条件下可能的最小变化。
+
+**只考察物体自身时保持原状，能否推出在被迫改变时总取最小变化？**
+
+固定无外因时保持原状，比较强制介入后两个都可行的改变量。
+
+关键词　惯性、变化、最小值
+
+**不能推出**　II.14 限定单独考察的对象。II.23 却从中选择外力介入时的一种结果。若保持只约束无干扰的演化，即使有可比较的最小值，也还没有选取它的规则。
+
+[研读笔记](studies/spinoza-s19.md)
+
+<a id="spinoza-intellect-cause"></a>
+
+### S20 《形而上学思想·第二部》
+
+`spinoza-intellect-cause` · 核心 · **待形式化**
+
+斯宾诺莎 · [ILIESI · ATSS，Gebhardt 编《全集》第一卷，1972 年重印本](<https://www.iliesi.cnr.it/spinoza/cogitata/cogitata_xhtml.html#253>) · II.2 论唯一性，联读正书 I.11 与附录 II.7
+
+**待核原文推断（节述）**
+
+- P1　假定有甲、乙两位必然存在的最完善者。各自的完善均出于自身。
+- P2　两者各自全知，都知道自己和对方。
+- P3　暂让乙是甲关于乙的观念为真且必然的根据，反向亦然。
+- C　甲、乙各有一种理智完善部分来自对方，因而都不符合完善出于自身的要求。
+
+**若甲必须知道乙，甲的理智完善就有一部分来自乙吗？**
+
+把观念真理的根据和赋予认识能力的原因分开解释，再考察等同二者的读法。
+
+关键词　全知、唯一性、因果
+
+**不能推出**　正书 I.11 比附录 II.2 多写了一步。即使把所知对象当作观念为真且必然的根据，还要说明它怎样成为认识者拥有完善的外因。两处共查一次。
+
+[研读笔记](studies/spinoza-s20.md)
+
+<a id="spinoza-devil"></a>
+
+### S21 《神、人及其幸福简论·第二部》
+
+`spinoza-devil` · 核心 · **待形式化**
+
+斯宾诺莎 · [荷兰文维基文库，修订 197949，参 Shirley 英译页 98–99](<https://nl.wikisource.org/w/index.php?title=Korte_Verhandeling_van_God,_de_mensch_en_deszelvs_welstand&oldid=197949>) · 第二部第二十五章 Van de duijvelen，对照第一部第十章及第二部第二十六章
+
+**待核原文推断（节述）**
+
+- P1　先假定一个思维者既不愿也不做任何善事，完全与神对立。
+- P2　持续来自事物的完善。本质与神性越多，持续越稳固。
+- P3　作者接着把这个思维者说成全无完善。
+- C　这样的思维者连片刻也不能存在。
+
+**“不愿也不做善事”与“全无完善”在排除魔鬼时是否等价？**
+
+分别把完全对立理解为无实在性、无行善意愿和没有爱的结合。逐项检验。
+
+关键词　否定、善恶、完善
+
+**尚未判定**　第二十五章先说全然不取于神，随后又以不愿也不做善事描述一种思维者。两种说法若等强，前者已经排除其实在性。若后者只说行动好坏，尚须解释为何它连思维所含的实在性也没有。
+
+[研读笔记](studies/spinoza-s21.md)
+
+<a id="spinoza-grammar"></a>
+
+### S22 《希伯来语语法纲要》
+
+`spinoza-grammar` · 核心 · **待形式化**
+
+斯宾诺莎 · [1677 年拉丁文影印，ILIESI · ATSS，参 Shirley 英译页 599–600、617–618](<https://www.iliesi.cnr.it/spinoza/SpiCGLH/SpiCGLH41.jpg>) · 第十章页 41–43，回读第五章页 17–18
+
+**待核原文推断（节述）**
+
+- P1　介词可以表示一个个体对另一个体的关系。
+- P2　质疑者认为关系不像一个种那样在其下有许多个体。
+- C　介词和专名一样，不能有复数形式。
+
+**介词表示一个关系，能据此排除介词的复数形式吗？**
+
+分开关系的个数、反复与强度，检查这句反对意见是谁提出的。
+
+关键词　介词、复数、归属
+
+**作者已反驳**　第十章把这项反对意见交给假想的对话者。作者的回答允许同一关系用复数形式表达，还区分了多个处所、关系反复出现和程度加强。不能把他反驳的推断登记为他自己的错误。
+
+[研读笔记](studies/spinoza-s22.md)
+
+<a id="spinoza-number"></a>
+
+### S23 《书信集·致胡德》
+
+`spinoza-number` · 核心 · **待形式化**
+
+斯宾诺莎 · [The Spinoza Web 编号，Shirley 英译，Morgan 编，2002](<https://spinozaweb.org/letters/58>) · 信 34，页 854–855，二十人例与紧随的概括
+
+**待核原文推断（节述）**
+
+- P1　真实定义只包含所定义者的本性，本身不列出多个个体或确定个数。
+- P2　每个存在者都有积极原因，原因在自身的本性和定义内，或在自身之外。
+- P3　即使让步承认恰有这个总数另有外在原因。
+- C　由多个个体组成的这一组中，每一个体都由外因产生，不能凭自身本性存在。
+
+**解释为何恰有这么多人，是否就说明每个人的存在都出自外因？**
+
+让外因改变人数，但保留一个始终由自身解释的成员。再问是否已有理由排除此情境。
+
+关键词　数量、因果、唯一性
+
+**不能推出**　信 34 先从每个存在者都有原因转向恰有这个数目的理由，又从数目的外因转回每一个体的外因。即使额外接受前一步，若数目取决于外因只要求外因能改变总数，末步仍少了分配到每个成员的依据。
+
+[研读笔记](studies/spinoza-s23.md)
+
+<a id="spinoza-examples"></a>
+
+### S24 《书信集·致舒勒》
+
+`spinoza-examples` · 核心 · **待形式化**
+
+斯宾诺莎 · [The Spinoza Web 编号，Shirley 英译，Morgan 编，2002](<https://spinozaweb.org/letters/115>) · 信 63 第四问、信 64 第四答，页 916–919，对照《简论》I.9 和《伦理学》I.21–23、I.36
+
+**待核原文推断（节述）**
+
+- P1　第 63 封第四问索取由神直接产生和经过中介产生的事例。
+- P2　第 64 封第四答在思想方面举绝对无限的理智，在广延方面举运动和静止。
+- P3　间接的例子为全宇宙的面貌。各部分有无限多的变化，整体仍保持同一。
+- C　仅凭该答列举的实例，是否足以要求每个间接无限样态都产生一个不同的后继？
+
+**列出直接与间接无限样态，是否已经保证每个间接无限样态都另有结果？**
+
+保留三类例子及其生成方式，改变间接者是否再有结果，并与 S06、S08 的模型对照。
+
+关键词　无限样态、结果、全称
+
+**读者追问**　第 64 封给出了进一步辨认模型对象的线索。从这三类例子本身推不出每个间接者都必须有后继。该信并未声称已证明这种全称要求，故不另记缺口。
+
+[研读笔记](studies/spinoza-s24.md)
+
+<a id="spinoza-peace"></a>
+
+### S25 《神学政治论·补注》
+
+`spinoza-peace` · 核心 · **待形式化**
+
+斯宾诺莎 · [拉丁文维基文库，修订 272521，参 Shirley 英译页 580–581](<https://la.wikisource.org/w/index.php?title=Tractatus_theologico-politicus/Caput_XVI&oldid=272521>) · 第十六章补注 33，对读第十六、二十章和《伦理学》IV.73
+
+**待核原文推断（节述）**
+
+- P1　人在受理性引导的程度上是自由的。
+- P2　理性劝人求和平。
+- P3　没有对共同法的遵守就不能得到和平。
+- C　人越受理性引导，就越恒常地遵守国家的法律、执行自己所服从的最高权力的命令。
+
+**理性劝人求和平，和平要求守共同法，能否再推出越理性就越一贯执行最高权力的命令？**
+
+把遵法设为和平的必要条件，比较两名都遵法但服从程度相同的人，并保留较弱读法。
+
+关键词　服从、比较、必要条件
+
+**尚未判定**　第 33 注从取得和平所需的条件转到行动的稳定程度。若比较相同机会中的执行次数，前提不足以保证严格增加。若说依据理性行事更稳固，须另查心理上的因果根据。
+
+[研读笔记](studies/spinoza-s25.md)
+
+<a id="spinoza-chances"></a>
+
+### S26 《书信集·致范德梅尔》
+
+`spinoza-chances` · 核心 · **待形式化**
+
+斯宾诺莎 · [The Spinoza Web 编号，Shirley 英译，Morgan 编，2002](<https://spinozaweb.org/letters/65>) · 信 38，页 862–863，三人等份、退出与猜数
+
+**待核原文推断（节述）**
+
+- P1　甲、乙、丙各押一份，三种互斥且穷尽的胜局等可能，赢家拿走三份。
+- P2　开局前丙取回一份，乙再付一份接下丙原有的胜机，胜局及其机会不变。
+- C　从甲的处境看，对面由两名各持一份者变成一名持两份者，并未改变他的机会与得失。
+
+**把原来的两份胜机合并到一人名下，何时不改变另一人的公平处境？**
+
+按三种等可能结果逐项核算净收益，改为可重复猜数，观察两种规则的差别。
+
+关键词　等可能、公平、数量
+
+**可推出**　第 38 封的换手例成立。把结果是否相同逐格列出，甲在每个结果中的净得都保持原样。信末推广到多次猜数时，须另外核对是否覆盖不同的等可能结果。
+
+[研读笔记](studies/spinoza-s26.md)
+
+<a id="spinoza-spheres"></a>
+
+### S27 《笛卡尔哲学原理·第三部》
+
+`spinoza-spheres` · 核心 · **待形式化**
+
+斯宾诺莎 · [ILIESI · ATSS，Gebhardt 编《全集》第一卷，1972 年重印本](<https://www.iliesi.cnr.it/spinoza/principia/principia_xhtml.html#228>) · 第三部设准、定义四、公理一及命题一至二，页 228–230
+
+**待核原文推断（节述）**
+
+- P1　第三部设准已经指定初始粒子不取球形，并说明一组球不能填满连续空间。
+- P2　依第三部定义四，物体上超出球形的部分就按此处用法叫作角。
+- C　依原书用词和原设准，初始粒子不是球形而被称作有角。
+
+**粒子不是球形在何处首次出现？命题一是否独立证明了初始形状？**
+
+先保留设准全文，再去掉非球形的语句。分开全体相似、近似等大与无空隙。
+
+关键词　假设、形状、论证依赖
+
+**可推出**　命题一的前半句已在设准中写明，后半句借本部对角的特殊定义。作者也给出不用非球形限定的理由。重复写出结论不足以据此指控循环。
+
+[研读笔记](studies/spinoza-s27.md)
 
 <a id="mozi"></a>
 

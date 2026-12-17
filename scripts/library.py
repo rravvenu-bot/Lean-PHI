@@ -285,7 +285,9 @@ def author_page(author, groups, unit_links, rows):
              "待校读列的是问题和检验建议，不能据此断定作者用了这一步。Lean 核查所列前提下的推导，"
              "独立复核还要检查原文归属与假设。", ""]
     if author == "斯宾诺莎":
-        lines += ["[四部著作对读](../studies/spinoza-reading.md) · "
+        lines += ["[原典初读总表](../studies/spinoza-corpus.md) · "
+                  "[往来书信](../studies/spinoza-letters.md) · "
+                  "[四部著作对读](../studies/spinoza-reading.md) · "
                   "[《伦理学》五部](../studies/spinoza-ethics-reading.md) · "
                   "[三部论著](../studies/spinoza-treatises-reading.md)", ""]
     for studied, heading in [(False, "待校读的原文与问题"), (True, "已有研究的内容与判定")]:

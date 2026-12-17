@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cglh-x-objection",
+    "speaker": "第十章假想的质疑者",
+    "attribution": "作者已反驳",
+    "force": "介词表示一个关系，能据此排除介词的复数形式吗？",
+    "tags": [
+      "计数",
+      "类比"
+    ],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": [
+          "P1",
+          "P2"
+        ],
+        "reading": "按作者对构造形的说明，关系只有一种而表达程度的形式仍可为复数。",
+        "result": "不能推出"
+      }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 # 斯宾诺莎 · 四部著作如何对读
 
-[按作者查进度](../research/spinoza.md) · [《伦理学》五部](spinoza-ethics-reading.md) · [三部论著](spinoza-treatises-reading.md) · [发现登记](../research/findings.json)
+[原典初读总表](spinoza-corpus.md) · [按作者查进度](../research/spinoza.md) · [《伦理学》五部](spinoza-ethics-reading.md) · [三部论著](spinoza-treatises-reading.md) · [发现登记](../research/findings.json)
 
 **文本初读，新增部分未机验。** 本页把原有 17 个问题和新提出的 S18 放回四部著作。另两张表按命题组、节和章补出前后论证。分组的用处是找到应回读的地方。只有专题笔记明确检验的推断才给出局部判定。原证明、研究者的加强、为检验设置的情境分列，避免用一种替换另一种。
 

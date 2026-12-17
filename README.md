@@ -24,7 +24,7 @@
 
 [笛卡尔研究内容与进度](research/descartes.md)列出《沉思集》与答辩的原文问题。[D03](studies/descartes-adequacy.md) 追问观念的内容需要怎样的原因。[D03A](studies/descartes-conservation.md) 另问此刻的保存关系为何会终止，可对照 [D03B](studies/descartes-keeper.md) 的自存与 [D03C](studies/descartes-perfections.md) 的自赋能力。
 
-[斯宾诺莎研究内容与进度](research/spinoza.md)覆盖《伦理学》五部与三部论著的已登记选题。[对读笔记](studies/spinoza-reading.md)串联各处原文。可从 [IV.7](studies/spinoza-s13.md) 追问有能力压制某种情感的更强者，是否就是实际压制它的那一个。
+[斯宾诺莎原典初读](studies/spinoza-corpus.md)覆盖八种正文、《神学政治论》39 条补注和 [88 条往来通信](studies/spinoza-letters.md)。[逐题判定](research/spinoza.md)另列论证缺口和机验情况。可从[信 34 的二十人例](studies/spinoza-s23.md)追问，解释恰有这么多人的外因是否也得逐个产生他们。早期的[四书对读](studies/spinoza-reading.md)与 [IV.7 的情感比较](studies/spinoza-s13.md)仍可查阅。
 
 ## 参与研究
 

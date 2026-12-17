@@ -689,6 +689,263 @@
           "countermodel"
         ]
       }
+    },
+    {
+      "id": "spinoza-least-change",
+      "title": "笛卡尔哲学原理·第二部",
+      "author": "斯宾诺莎",
+      "edition": "ILIESI · ATSS，Gebhardt 编《全集》第一卷，1972 年重印本",
+      "url": "https://www.iliesi.cnr.it/spinoza/principia/principia_xhtml.html#211",
+      "role": "核心",
+      "location": "II.23 的证明，回引 II.14，对照 II.19–22、II.24–30",
+      "question": "只考察物体自身时保持原状，能否推出在被迫改变时总取最小变化？",
+      "test": "固定无外因时保持原状，比较强制介入后两个都可行的改变量。",
+      "terms": [
+        "惯性",
+        "变化",
+        "最小值"
+      ],
+      "stage": "text",
+      "case": "S19",
+      "study": "studies/spinoza-s19.md",
+      "argument": {
+        "premises": [
+          "一个简单而未分的事物，单独就其自身考察，总尽其所能保持同一状态。",
+          "现在只看物体的样态确实被迫改变的场合。"
+        ],
+        "conclusion": "实际发生的变化总是该条件下可能的最小变化。"
+      },
+      "verdict": "不能推出",
+      "summary": "II.14 限定单独考察的对象。II.23 却从中选择外力介入时的一种结果。若保持只约束无干扰的演化，即使有可比较的最小值，也还没有选取它的规则。"
+    },
+    {
+      "id": "spinoza-intellect-cause",
+      "title": "形而上学思想·第二部",
+      "author": "斯宾诺莎",
+      "edition": "ILIESI · ATSS，Gebhardt 编《全集》第一卷，1972 年重印本",
+      "url": "https://www.iliesi.cnr.it/spinoza/cogitata/cogitata_xhtml.html#253",
+      "role": "核心",
+      "location": "II.2 论唯一性，联读正书 I.11 与附录 II.7",
+      "question": "若甲必须知道乙，甲的理智完善就有一部分来自乙吗？",
+      "test": "把观念真理的根据和赋予认识能力的原因分开解释，再考察等同二者的读法。",
+      "terms": [
+        "全知",
+        "唯一性",
+        "因果"
+      ],
+      "stage": "text",
+      "case": "S20",
+      "study": "studies/spinoza-s20.md",
+      "argument": {
+        "premises": [
+          "假定有甲、乙两位必然存在的最完善者。各自的完善均出于自身。",
+          "两者各自全知，都知道自己和对方。",
+          "暂让乙是甲关于乙的观念为真且必然的根据，反向亦然。"
+        ],
+        "conclusion": "甲、乙各有一种理智完善部分来自对方，因而都不符合完善出于自身的要求。"
+      },
+      "verdict": "不能推出",
+      "summary": "正书 I.11 比附录 II.2 多写了一步。即使把所知对象当作观念为真且必然的根据，还要说明它怎样成为认识者拥有完善的外因。两处共查一次。"
+    },
+    {
+      "id": "spinoza-devil",
+      "title": "神、人及其幸福简论·第二部",
+      "author": "斯宾诺莎",
+      "edition": "荷兰文维基文库，修订 197949，参 Shirley 英译页 98–99",
+      "url": "https://nl.wikisource.org/w/index.php?title=Korte_Verhandeling_van_God,_de_mensch_en_deszelvs_welstand&oldid=197949",
+      "role": "核心",
+      "location": "第二部第二十五章 Van de duijvelen，对照第一部第十章及第二部第二十六章",
+      "question": "“不愿也不做善事”与“全无完善”在排除魔鬼时是否等价？",
+      "test": "分别把完全对立理解为无实在性、无行善意愿和没有爱的结合。逐项检验。",
+      "terms": [
+        "否定",
+        "善恶",
+        "完善"
+      ],
+      "stage": "text",
+      "case": "S21",
+      "study": "studies/spinoza-s21.md",
+      "argument": {
+        "premises": [
+          "先假定一个思维者既不愿也不做任何善事，完全与神对立。",
+          "持续来自事物的完善。本质与神性越多，持续越稳固。",
+          "作者接着把这个思维者说成全无完善。"
+        ],
+        "conclusion": "这样的思维者连片刻也不能存在。"
+      },
+      "verdict": "尚未判定",
+      "summary": "第二十五章先说全然不取于神，随后又以不愿也不做善事描述一种思维者。两种说法若等强，前者已经排除其实在性。若后者只说行动好坏，尚须解释为何它连思维所含的实在性也没有。"
+    },
+    {
+      "id": "spinoza-grammar",
+      "title": "希伯来语语法纲要",
+      "author": "斯宾诺莎",
+      "edition": "1677 年拉丁文影印，ILIESI · ATSS，参 Shirley 英译页 599–600、617–618",
+      "url": "https://www.iliesi.cnr.it/spinoza/SpiCGLH/SpiCGLH41.jpg",
+      "role": "核心",
+      "location": "第十章页 41–43，回读第五章页 17–18",
+      "question": "介词表示一个关系，能据此排除介词的复数形式吗？",
+      "test": "分开关系的个数、反复与强度，检查这句反对意见是谁提出的。",
+      "terms": [
+        "介词",
+        "复数",
+        "归属"
+      ],
+      "stage": "text",
+      "case": "S22",
+      "study": "studies/spinoza-s22.md",
+      "argument": {
+        "premises": [
+          "介词可以表示一个个体对另一个体的关系。",
+          "质疑者认为关系不像一个种那样在其下有许多个体。"
+        ],
+        "conclusion": "介词和专名一样，不能有复数形式。"
+      },
+      "verdict": "作者已反驳",
+      "summary": "第十章把这项反对意见交给假想的对话者。作者的回答允许同一关系用复数形式表达，还区分了多个处所、关系反复出现和程度加强。不能把他反驳的推断登记为他自己的错误。"
+    },
+    {
+      "id": "spinoza-number",
+      "title": "书信集·致胡德",
+      "author": "斯宾诺莎",
+      "edition": "The Spinoza Web 编号，Shirley 英译，Morgan 编，2002",
+      "url": "https://spinozaweb.org/letters/58",
+      "role": "核心",
+      "location": "信 34，页 854–855，二十人例与紧随的概括",
+      "question": "解释为何恰有这么多人，是否就说明每个人的存在都出自外因？",
+      "test": "让外因改变人数，但保留一个始终由自身解释的成员。再问是否已有理由排除此情境。",
+      "terms": [
+        "数量",
+        "因果",
+        "唯一性"
+      ],
+      "stage": "text",
+      "case": "S23",
+      "study": "studies/spinoza-s23.md",
+      "argument": {
+        "premises": [
+          "真实定义只包含所定义者的本性，本身不列出多个个体或确定个数。",
+          "每个存在者都有积极原因，原因在自身的本性和定义内，或在自身之外。",
+          "即使让步承认恰有这个总数另有外在原因。"
+        ],
+        "conclusion": "由多个个体组成的这一组中，每一个体都由外因产生，不能凭自身本性存在。"
+      },
+      "verdict": "不能推出",
+      "summary": "信 34 先从每个存在者都有原因转向恰有这个数目的理由，又从数目的外因转回每一个体的外因。即使额外接受前一步，若数目取决于外因只要求外因能改变总数，末步仍少了分配到每个成员的依据。"
+    },
+    {
+      "id": "spinoza-examples",
+      "title": "书信集·致舒勒",
+      "author": "斯宾诺莎",
+      "edition": "The Spinoza Web 编号，Shirley 英译，Morgan 编，2002",
+      "url": "https://spinozaweb.org/letters/115",
+      "role": "核心",
+      "location": "信 63 第四问、信 64 第四答，页 916–919，对照《简论》I.9 和《伦理学》I.21–23、I.36",
+      "question": "列出直接与间接无限样态，是否已经保证每个间接无限样态都另有结果？",
+      "test": "保留三类例子及其生成方式，改变间接者是否再有结果，并与 S06、S08 的模型对照。",
+      "terms": [
+        "无限样态",
+        "结果",
+        "全称"
+      ],
+      "stage": "text",
+      "case": "S24",
+      "study": "studies/spinoza-s24.md",
+      "argument": {
+        "premises": [
+          "第 63 封第四问索取由神直接产生和经过中介产生的事例。",
+          "第 64 封第四答在思想方面举绝对无限的理智，在广延方面举运动和静止。",
+          "间接的例子为全宇宙的面貌。各部分有无限多的变化，整体仍保持同一。"
+        ],
+        "conclusion": "仅凭该答列举的实例，是否足以要求每个间接无限样态都产生一个不同的后继？"
+      },
+      "verdict": "读者追问",
+      "summary": "第 64 封给出了进一步辨认模型对象的线索。从这三类例子本身推不出每个间接者都必须有后继。该信并未声称已证明这种全称要求，故不另记缺口。"
+    },
+    {
+      "id": "spinoza-peace",
+      "title": "神学政治论·补注",
+      "author": "斯宾诺莎",
+      "edition": "拉丁文维基文库，修订 272521，参 Shirley 英译页 580–581",
+      "url": "https://la.wikisource.org/w/index.php?title=Tractatus_theologico-politicus/Caput_XVI&oldid=272521",
+      "role": "核心",
+      "location": "第十六章补注 33，对读第十六、二十章和《伦理学》IV.73",
+      "question": "理性劝人求和平，和平要求守共同法，能否再推出越理性就越一贯执行最高权力的命令？",
+      "test": "把遵法设为和平的必要条件，比较两名都遵法但服从程度相同的人，并保留较弱读法。",
+      "terms": [
+        "服从",
+        "比较",
+        "必要条件"
+      ],
+      "stage": "text",
+      "case": "S25",
+      "study": "studies/spinoza-s25.md",
+      "argument": {
+        "premises": [
+          "人在受理性引导的程度上是自由的。",
+          "理性劝人求和平。",
+          "没有对共同法的遵守就不能得到和平。"
+        ],
+        "conclusion": "人越受理性引导，就越恒常地遵守国家的法律、执行自己所服从的最高权力的命令。"
+      },
+      "verdict": "尚未判定",
+      "summary": "第 33 注从取得和平所需的条件转到行动的稳定程度。若比较相同机会中的执行次数，前提不足以保证严格增加。若说依据理性行事更稳固，须另查心理上的因果根据。"
+    },
+    {
+      "id": "spinoza-chances",
+      "title": "书信集·致范德梅尔",
+      "author": "斯宾诺莎",
+      "edition": "The Spinoza Web 编号，Shirley 英译，Morgan 编，2002",
+      "url": "https://spinozaweb.org/letters/65",
+      "role": "核心",
+      "location": "信 38，页 862–863，三人等份、退出与猜数",
+      "question": "把原来的两份胜机合并到一人名下，何时不改变另一人的公平处境？",
+      "test": "按三种等可能结果逐项核算净收益，改为可重复猜数，观察两种规则的差别。",
+      "terms": [
+        "等可能",
+        "公平",
+        "数量"
+      ],
+      "stage": "text",
+      "case": "S26",
+      "study": "studies/spinoza-s26.md",
+      "argument": {
+        "premises": [
+          "甲、乙、丙各押一份，三种互斥且穷尽的胜局等可能，赢家拿走三份。",
+          "开局前丙取回一份，乙再付一份接下丙原有的胜机，胜局及其机会不变。"
+        ],
+        "conclusion": "从甲的处境看，对面由两名各持一份者变成一名持两份者，并未改变他的机会与得失。"
+      },
+      "verdict": "可推出",
+      "summary": "第 38 封的换手例成立。把结果是否相同逐格列出，甲在每个结果中的净得都保持原样。信末推广到多次猜数时，须另外核对是否覆盖不同的等可能结果。"
+    },
+    {
+      "id": "spinoza-spheres",
+      "title": "笛卡尔哲学原理·第三部",
+      "author": "斯宾诺莎",
+      "edition": "ILIESI · ATSS，Gebhardt 编《全集》第一卷，1972 年重印本",
+      "url": "https://www.iliesi.cnr.it/spinoza/principia/principia_xhtml.html#228",
+      "role": "核心",
+      "location": "第三部设准、定义四、公理一及命题一至二，页 228–230",
+      "question": "粒子不是球形在何处首次出现？命题一是否独立证明了初始形状？",
+      "test": "先保留设准全文，再去掉非球形的语句。分开全体相似、近似等大与无空隙。",
+      "terms": [
+        "假设",
+        "形状",
+        "论证依赖"
+      ],
+      "stage": "text",
+      "case": "S27",
+      "study": "studies/spinoza-s27.md",
+      "argument": {
+        "premises": [
+          "第三部设准已经指定初始粒子不取球形，并说明一组球不能填满连续空间。",
+          "依第三部定义四，物体上超出球形的部分就按此处用法叫作角。"
+        ],
+        "conclusion": "依原书用词和原设准，初始粒子不是球形而被称作有角。"
+      },
+      "verdict": "可推出",
+      "summary": "命题一的前半句已在设准中写明，后半句借本部对角的特殊定义。作者也给出不用非球形限定的理由。重复写出结论不足以据此指控循环。"
     }
   ]
 }
