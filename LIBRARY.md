@@ -8,9 +8,17 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 42 · **机验反例** 39 · **未经证明的隐含前提** 21
+**可定位的论证缺口** 47 · **机验反例** 44 · **未经证明的隐含前提** 23
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
+
+### Cristina Nencha《回应法恩的模态方案出了什么问题？》 · 第 5 节，初评 α 与 δ 后以 This initial analysis shows 起首的小结
+
+前文认为 α 善于抵御反例却容易循环，δ 相反。小结保留抵御反例的判断，把另一项改成 α 不善避免特设而 δ 相反。　[原文](<https://academic.oup.com/analysis/article/86/1/92/8441972>) · [笔记](studies/analytic-nencha-criteria.md) · [单元](library/logic.md#analytic-nencha-criteria)（待独立复核）
+
+- 论证缺口　四个方案可以都有独立动机，在避免特设上并列高评价。这仍不足以单独选出最佳方案，也保留前文关于循环和反例的全部高低判断，却使小结中 α 在避免特设上的低评价为假。
+- 机验反例　[criterionCounterexample](LeanPhi/Nencha/Criteria.lean)
+- 范围　仅检验刊出小结对前文评价的概括。第 6 节开头又讨论循环。是否笔误尚未判定，未据此否定作者的本质论立场。待独立复核。
 
 ### 亚里士多德《尼各马可伦理学（技艺与德性）》 · II.6，1106b8–16，从比较德性与技艺到断定德性的目标
 
@@ -27,6 +35,14 @@
 - 论证缺口　B 可以恰好覆盖两个非空种的总体。即使只有 B 解释 A，二者仍可同范围。每个种之外另有 B，并不能提供一个有 A 而没有 B 的对象。
 - 机验反例　[sameExtentCounterexample](LeanPhi/Aristotle/CauseExtent.lean)
 - 范围　只计上述局部前提下的推导。Mure 将两项范围差都列为前提。若采该译或已给定另一种经互斥的原因有 A，反例不适用。解释方向独立于词项的范围。原文归因待复核。
+
+### 亚里士多德《形而上学》 · 《形而上学》IV.4，1008b18–23，从择优到判断甜与不甜。对照 1008b12–18、23–27
+
+认为一项较好而另一项不较好，避井、寻水、见人，并不对一切都同样看待，因而也必须认为一物是人、另一物不是人，一物甜、另一物不甜。　[原文](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · [笔记](studies/aristotle-choice-taste.md) · [单元](#aristotle-choice-taste)（待独立复核）
+
+- 论证缺口　即使承认好坏判断及人和非人的区分，饮水、见人和避井也没有给出哪一物被判为甜。有甜食而未尝，只判断过水和清汤不甜，可以保留全部实践理由且缺少肯定甜的判断。
+- 机验反例　[tasteCounterexample](LeanPhi/Aristotle/ChoiceTaste.lean)
+- 范围　只检验 1008b18–20 按字面要求两组实际判断的读法。若甜味只为举例，或仅要求一般辨别能力，反例不适用。段末至少对好坏有确定判断的结论仍成立。待独立复核。
 
 ### 龙树造、青目释《中论·观去来品》 · 《中论》第二品第 5 偈及释文，T30.1564.4a13–17
 
@@ -219,6 +235,32 @@
 - 机验反例　[compareTrials](LeanPhi/Hume/MissingShade.lean)
 - 范围　仅反驳无例外的全称形式。休谟自己承认例外，不另计论证缺口，也没有证明实际补色能力。
 
+### 休谟《宗教的自然史·信仰的保存》 · N 1.7–8，Bea 36 起
+
+保存比创立容易，同一理由能维持信仰，由此排除大众后来弃一神而信多神。　[原文](<https://davidhume.org/texts/n/1#7>) · [笔记](studies/hume-preservation.md) · [单元](#hume-preservation)（待独立复核）
+
+- 论证缺口　证明和注意能力始终可得，实际投入仍可降到维持所需的量以下。
+- 机验反例　[lapse](LeanPhi/Hume/Preservation.lean)
+- 范围　限第 7 段的能力到必然性。第 8 段的保证已明说，未计为隐含前提。
+
+### 休谟《论灵魂不朽·生前与死后的切身关系》 · IS 6，Mil 592 末句
+
+承认同一灵魂生前已存在，若先前状态与我无涉，便推后来也无涉。　[原文](<https://davidhume.org/texts/is#6>) · [笔记](studies/hume-beforebirth.md) · [单元](#hume-beforebirth)（待独立复核）
+
+- 论证缺口　存在没有中断，传递记忆的条件却可以只在出生时中断。
+- 机验反例　[asymmetricTrace](LeanPhi/Hume/Concern.lean)
+- 未经证明的隐含前提　凡能连接现生与死后的心理延续，也应能连接生前与现生。
+- 范围　限“关乎”指相邻阶段的心理延续。让出不朽者先存的推断，不判定有无来生。
+
+### 休谟《英国史·不列颠部族与首领的权力》 · H 1.3 首句
+
+部族尚武，财产只有武器和牲畜，又已喜爱自由，因而首领不可能确立专制权力。　[原文](<https://davidhume.org/texts/h/1#3>) · [笔记](studies/hume-chiefs.md) · [单元](#hume-chiefs)（待独立复核）
+
+- 论证缺口　两派各有 2 份武力，卫队有 3 份。两派能联合才会在同一场对抗中占优。
+- 机验反例　[separated](LeanPhi/Hume/Chiefs.lean)
+- 未经证明的隐含前提　首领每次施压时，反抗者都能及时动员足以阻止强制的力量。
+- 范围　限直接强制与“不可能”的强读法，不估算古代政体的实际分布。
+
 ### 斯宾诺莎《伦理学·第一部（论证逐步复查）》 · I.1 D3、D5 → 实体本性在先
 
 样态通过实体构想，实体无需他物，因而实体在本性上先于样态。　[原文](<https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo>) · [笔记](studies/argument-audit.md) · [单元](#spinoza-argument-audit)（待独立复核）
@@ -374,11 +416,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1356 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1372 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1285 · **待形式化** 16 · **待独立复核** 55 · **已复核** 0
+**待校读** 1291 · **待形式化** 16 · **待独立复核** 65 · **已复核** 0
 
-**原文、译本或选集** 1213 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1229 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -392,13 +434,13 @@
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
 | [佛教经论与跨地域传承](#area-buddhism) | 13 | 99 |
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
-| [古希腊与罗马](#area-classical) | 12 | 161 |
+| [古希腊与罗马](#area-classical) | 12 | 162 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 160 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 173 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
-| [逻辑、分析哲学与实用主义](#area-logic) | 5 | 44 |
+| [逻辑、分析哲学与实用主义](#area-logic) | 5 | 46 |
 | [科学哲学、心灵与人文科学](#area-science) | 6 | 43 |
 | [伦理、政治、法律与艺术](#area-society) | 7 | 58 |
 | [非洲、美洲、加勒比与大洋洲](#area-world) | 5 | 45 |
@@ -414,7 +456,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 12 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 13 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -516,7 +558,7 @@
 | [毕达哥拉斯学派与数论传统](library/classical.md#pythagorean) | [《克塞诺芬尼诗残篇·小犬》](library/classical.md#pythagorean-soul)、[《名哲言行录·毕达哥拉斯传》](library/classical.md#pythagorean-life)、[《毕达哥拉斯派论数的证言》](library/classical.md#pythagorean-number)、[《名哲言行录·菲洛劳斯传》](library/classical.md#pythagorean-philolaus)、[《名哲言行录·阿尔库塔斯传》](library/classical.md#pythagorean-archytas)、[《名哲言行录·欧多克索斯传》](library/classical.md#pythagorean-eudoxus) | 6 | 0 |
 | [苏格拉底、智者与苏格拉底诸派](library/classical.md#socratic) | [《回忆苏格拉底》](library/classical.md#socratic-memorabilia)、[《苏格拉底的申辩》](library/classical.md#socratic-apology)、[《经济论》](library/classical.md#socratic-economics)、[《会饮》](library/classical.md#socratic-symposium)、[《居鲁士的教育》](library/classical.md#socratic-cyrus)、[《名哲言行录·普罗泰戈拉传》](library/classical.md#socratic-protagoras)、[《名哲言行录·欧几里得传》](library/classical.md#socratic-megara)、[《名哲言行录·阿里斯提卜传》](library/classical.md#socratic-cyrene)、[《名哲言行录·赫格西亚派》](library/classical.md#socratic-hegesias)、[《名哲言行录·安提斯泰尼传》](library/classical.md#socratic-antisthenes)、[《名哲言行录·第欧根尼传》](library/classical.md#socratic-diogenes)、[《名哲言行录·希帕基娅传》](library/classical.md#socratic-hipparchia) | 12 | 0 |
 | [柏拉图与学园对话](library/classical.md#plato) | [《申辩篇》](library/classical.md#plato-apology)、[《游叙弗伦篇》](library/classical.md#plato-euthyphro)、[《克里同篇》](library/classical.md#plato-crito)、[《拉刻斯篇》](library/classical.md#plato-laches)、[《卡尔米德篇》](library/classical.md#plato-charmides)、[《吕西斯篇》](library/classical.md#plato-lysis)、[《伊安篇》](library/classical.md#plato-ion)、[《普罗泰戈拉篇》](library/classical.md#plato-protagoras)、[《高尔吉亚篇》](library/classical.md#plato-gorgias)、[《美诺篇》](library/classical.md#plato-meno)、[《欧绪德谟篇》](library/classical.md#plato-euthydemus)、[《克拉底鲁篇》](library/classical.md#plato-cratylus)、[《斐多篇》](library/classical.md#plato-phaedo)、[《会饮篇》](library/classical.md#plato-symposium)、[《斐德若篇》](library/classical.md#plato-phaedrus)、[《理想国·正义》](library/classical.md#plato-republic)、[《理想国·线喻》](library/classical.md#plato-republic-line)、[《理想国·洞喻》](library/classical.md#plato-republic-cave)、[《巴门尼德篇》](library/classical.md#plato-parmenides)、[《泰阿泰德篇》](library/classical.md#plato-theaetetus)、[《智者篇》](library/classical.md#plato-sophist)、[《政治家篇》](library/classical.md#plato-statesman)、[《斐勒布篇》](library/classical.md#plato-philebus)、[《蒂迈欧篇》](library/classical.md#plato-timaeus)、[《克里提亚篇》](library/classical.md#plato-critias)、[《法律篇》](library/classical.md#plato-laws)、[《第七封信》](library/classical.md#plato-letter)、[《美涅克塞努篇》](library/classical.md#plato-menexenus)、[《小希庇阿斯篇》](library/classical.md#plato-hippias)、[《阿尔基比亚德前篇》](library/classical.md#plato-alcibiades) | 30 | 0 |
-| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 12 | 10 |
+| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 13 | 12 |
 | [逍遥学派与希腊自然研究](library/classical.md#peripatetic) | [《物理学》](library/classical.md#peripatetic-physics)、[《论天》](library/classical.md#peripatetic-heavens)、[《论生成与消灭》](library/classical.md#peripatetic-generation)、[《气象学》](library/classical.md#peripatetic-meteorology)、[《论灵魂》](library/classical.md#peripatetic-soul)、[《论感觉与感觉对象》](library/classical.md#peripatetic-sense)、[《论记忆与回忆》](library/classical.md#peripatetic-memory)、[《论睡眠与清醒》](library/classical.md#peripatetic-sleep)、[《论梦》](library/classical.md#peripatetic-dreams)、[《论动物的部分》](library/classical.md#peripatetic-parts)、[《动物志》](library/classical.md#peripatetic-history)、[《论动物运动》](library/classical.md#peripatetic-motion)、[《政治学》](library/classical.md#peripatetic-politics)、[《雅典政制》](library/classical.md#peripatetic-constitution)、[《修辞学》](library/classical.md#peripatetic-rhetoric)、[《诗学》](library/classical.md#peripatetic-poetics)、[《性格论》](library/classical.md#peripatetic-characters)、[《论古代医学》](library/classical.md#peripatetic-ancient)、[《论神圣病》](library/classical.md#peripatetic-sacred)、[《几何原本》](library/classical.md#peripatetic-elements) | 20 | 0 |
 | [伊壁鸠鲁学派](library/classical.md#epicurean) | [《致美诺伊克斯书》](library/classical.md#epicurean-menoeceus)、[《致希罗多德书》](library/classical.md#epicurean-herodotus)、[《致皮托克勒斯书》](library/classical.md#epicurean-pythocles)、[《主要教说》](library/classical.md#epicurean-doctrines)、[《主要教说·快乐的限度》](library/classical.md#epicurean-limits)、[《物性论·微粒与偏斜》](library/classical.md#epicurean-lucretius)、[《物性论·心灵与死亡》](library/classical.md#epicurean-mortality)、[《物性论·语言的起源》](library/classical.md#epicurean-language)、[《论隐居之训》](library/classical.md#epicurean-obscurity) | 9 | 0 |
 | [早期与罗马斯多亚学派](library/classical.md#stoicism) | [《名哲言行录·芝诺传中的逻辑学》](library/classical.md#stoicism-logic)、[《名哲言行录·芝诺传中的伦理学》](library/classical.md#stoicism-ethics)、[《名哲言行录·芝诺传中的物理学》](library/classical.md#stoicism-physics)、[《名哲言行录·阿里斯顿传》](library/classical.md#stoicism-ariston)、[《论天意》](library/classical.md#stoicism-providence)、[《论愤怒》](library/classical.md#stoicism-anger)、[《论幸福生活》](library/classical.md#stoicism-happy)、[《论生命之短暂》](library/classical.md#stoicism-brevity)、[《论恩惠》](library/classical.md#stoicism-benefits)、[《论仁慈》](library/classical.md#stoicism-clemency)、[《自然问题》](library/classical.md#stoicism-nature)、[《手册》](library/classical.md#stoicism-enchiridion)、[《论说集》](library/classical.md#stoicism-discourses)、[《沉思录》](library/classical.md#stoicism-meditations) | 14 | 0 |
@@ -552,7 +594,7 @@
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
 | [贝克莱与非物质论](library/early-modern.md#berkeley) | [《视觉新论·距离》](library/early-modern.md#berkeley-vision)、[《视觉新论·可见与可触》](library/early-modern.md#berkeley-touch)、[《人类知识原理·抽象》](library/early-modern.md#berkeley-abstraction)、[《人类知识原理·存在》](library/early-modern.md#berkeley-esse)、[《海拉斯与斐洛诺斯的三篇对话》](library/early-modern.md#berkeley-dialogues)、[《提问者》](library/early-modern.md#berkeley-querist) | 6 | 0 |
-| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 12 | 12 |
+| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues)、[《宗教的自然史》](#hume-preservation)、[《论激情》](#hume-mixture)、[《论灵魂不朽》](#hume-beforebirth)、[《英国史》](#hume-chiefs)、[《人性论摘要》](#hume-abstract-custom)、[《一位绅士给爱丁堡友人的信》](#hume-letter-cause)、[《论趣味的标准》](#hume-taste-judge)、[《论原始契约》](#hume-contract-exit)、[《论贸易平衡》](#hume-trade-balance) | 25 | 17 |
 | [英国道德感学派与伦理争论](library/early-modern.md#sentiments) | [《德性或功绩研究》](library/early-modern.md#sentiments-virtue)、[《论机智与幽默的自由》](library/early-modern.md#sentiments-wit)、[《蜜蜂的寓言》](library/early-modern.md#sentiments-bees)、[《论人性讲道集》](library/early-modern.md#sentiments-butler)、[《论德性或道德善观念的起源》](library/early-modern.md#sentiments-hutcheson)、[《论美、秩序、和谐与设计观念的起源》](library/early-modern.md#sentiments-beauty)、[《道德主要问题评论》](library/early-modern.md#sentiments-price)、[《道德情操论·同感》](library/early-modern.md#sentiments-smith)、[《道德情操论·自我判断》](library/early-modern.md#sentiments-spectator)、[《论同情书简》](library/early-modern.md#sentiments-grouchy) | 10 | 0 |
 | [苏格兰常识哲学与社会史](library/early-modern.md#commonsense) | [《依常识原理探究人类心灵》](library/early-modern.md#commonsense-mind)、[《人的理智能力论·记忆》](library/early-modern.md#commonsense-memory)、[《人的理智能力论·判断》](library/early-modern.md#commonsense-judgment)、[《人的行动能力论》](library/early-modern.md#commonsense-active)、[《文明社会史论》](library/early-modern.md#commonsense-civil)、[《天文学史》](library/early-modern.md#commonsense-astronomy) | 6 | 0 |
 | [法国启蒙、百科全书派与唯物论](library/early-modern.md#lumieres) | [《论法的精神》](library/early-modern.md#lumieres-laws)、[《波斯人信札》](library/early-modern.md#lumieres-letters)、[《哲学通信》](library/early-modern.md#lumieres-england)、[《论宽容》](library/early-modern.md#lumieres-tolerance)、[《老实人》](library/early-modern.md#lumieres-candide)、[《百科全书·序论》](library/early-modern.md#lumieres-encyclopedia)、[《关于盲人的信》](library/early-modern.md#lumieres-blind)、[《达朗贝尔的梦》](library/early-modern.md#lumieres-dream)、[《布干维尔航行记补篇》](library/early-modern.md#lumieres-tahiti)、[《感觉论》](library/early-modern.md#lumieres-sensation)、[《人是机器》](library/early-modern.md#lumieres-machine)、[《论精神》](library/early-modern.md#lumieres-interest)、[《自然体系》](library/early-modern.md#lumieres-nature)、[《人类精神进步史表纲要》](library/early-modern.md#lumieres-progress) | 14 | 0 |
@@ -613,7 +655,7 @@
 | --- | --- | ---: | ---: |
 | [实用主义与新实用主义](library/logic.md#pragmatism) | [《信念的确定》](library/logic.md#pragmatism-fix)、[《怎样使我们的观念清楚》](library/logic.md#pragmatism-clear)、[《什么是符号》](library/logic.md#pragmatism-sign)、[《信仰的意志》](library/logic.md#pragmatism-option)、[《实用主义》](library/logic.md#pragmatism-squirrel)、[《我们怎样思维》](library/logic.md#pragmatism-inquiry)、[《民主主义与教育》](library/logic.md#pragmatism-learning)、[《确定性的寻求》](library/logic.md#pragmatism-certainty)、[《科学与视角的客观性》](library/logic.md#pragmatism-perspective)、[《实用主义与社会学》](library/logic.md#pragmatism-truth)、[《实用主义的后果》](library/logic.md#pragmatism-consequences) | 11 | 0 |
 | [数理逻辑、逻辑主义与数学基础](library/logic.md#logicism) | [《思维规律研究》](library/logic.md#logicism-boole)、[《概念文字》](library/logic.md#logicism-frege)、[《算术基础》](library/logic.md#logicism-number)、[《数理逻辑的哲学重要性》](library/logic.md#logicism-russell)、[《数理哲学导论》](library/logic.md#logicism-intro)、[《数学基础》](library/logic.md#logicism-hilbert)、[《直觉主义剑桥讲演》](library/logic.md#logicism-brouwer)、[《论《数学原理》及相关系统中的形式不可判定命题Ⅰ》](library/logic.md#logicism-godel)、[《从哲学观点看数学基础的现代发展》](library/logic.md#logicism-lecture)、[《初等数论的一个不可解问题》](library/logic.md#logicism-church)、[《论可计算数及其在判定问题中的应用》](library/logic.md#logicism-turing) | 11 | 0 |
-| [分析哲学与维特根斯坦](library/logic.md#analytic) | [《论意义与指称》](library/logic.md#analytic-sense)、[《论指称》](library/logic.md#analytic-denote)、[《论指称（On Referring）》](library/logic.md#analytic-referring)、[《哲学问题》](library/logic.md#analytic-table)、[《神秘主义与逻辑》](library/logic.md#analytic-mysticism)、[《逻辑哲学论》](library/logic.md#analytic-tractatus)、[《哲学讲演录》](library/logic.md#analytic-lecture)、[《哲学研究》](library/logic.md#analytic-games)、[《哲学研究·遵守规则》](library/logic.md#analytic-rules)、[《论确定性》](library/logic.md#analytic-hinge) | 10 | 0 |
+| [分析哲学与维特根斯坦](library/logic.md#analytic) | [《论意义与指称》](library/logic.md#analytic-sense)、[《论指称》](library/logic.md#analytic-denote)、[《论指称（On Referring）》](library/logic.md#analytic-referring)、[《哲学问题》](library/logic.md#analytic-table)、[《神秘主义与逻辑》](library/logic.md#analytic-mysticism)、[《逻辑哲学论》](library/logic.md#analytic-tractatus)、[《哲学讲演录》](library/logic.md#analytic-lecture)、[《哲学研究》](library/logic.md#analytic-games)、[《哲学研究·遵守规则》](library/logic.md#analytic-rules)、[《论确定性》](library/logic.md#analytic-hinge)、[《回应法恩的模态方案出了什么问题？》](library/logic.md#analytic-nencha) | 12 | 2 |
 | [语言哲学与语用学](library/logic.md#language) | [《如何以言行事》](library/logic.md#language-actions)、[《意义》](library/logic.md#language-meaning)、[《命名与必然性》](library/logic.md#language-proper)、[《“意义”的意义》](library/logic.md#language-water)、[《个人主义与心灵》](library/logic.md#language-arthritis)、[《行动、理由与原因》](library/logic.md#language-reason) | 6 | 0 |
 | [当代知识论与形而上学](library/logic.md#knowledge) | [《得到辩护的真信念是知识吗》](library/logic.md#knowledge-gettier)、[《认识不正义》](library/logic.md#knowledge-injustice)、[《足够真实（True Enough）》](library/logic.md#knowledge-understanding)、[《克服认识论》](library/logic.md#knowledge-overcome)、[《因果性》](library/logic.md#knowledge-cause)、[《理由与人格》](library/logic.md#knowledge-identity) | 6 | 0 |
 
@@ -1424,17 +1466,21 @@
 
 <a id="mozi-jing-shang"></a>
 
-### 《墨子·经上》
+### M12 《墨子·经上》
 
-`mozi-jing-shang` · 核心 · **待校读**
+`mozi-jing-shang` · 核心 · **待独立复核**
 
-墨家 · [维基文库《墨子》简体转换本](<https://zh.wikisource.org/zh-hans/墨子/經上>) · 《墨经》“尽”条，前后接宇、穷、始等条
+墨家 · [维基文库《墨子》简体转换本，版本 2637042。对读《经说上》版本 2637044 与《墨子閒詁》卷十版本 853994](<https://zh.wikisource.org/zh-hans/墨子/經上>) · 第四十篇“尽”条，在穷与始之间。连读宇至化，并对照《经说上》同条与见条
 
 **把“尽”解释为没有反例，是否足以推出至少有一例成立？**
 
-先令圈内没有马，再放入一匹白马。每次分别检验圈内没有非白马与圈内有白马。
+圈外有马。分别令圈内无马、只有白马、只有黑马、白黑各一匹。比较没有非白马、有马和有白马，再查否定整句时是否仍以有马为前提。
 
 关键词　尽、莫不然、空类、存在
+
+**读者追问**　空圈与白马圈都没有非白马，只有后者有白马。已知没有反例且可判色时，有白马与有马等价。形式推断已机验。原句是释义，未见作者从无反例推出存在。“尽”是否以已有对象为使用条件，仍待复核。
+
+[研读笔记](studies/mozi-jing-shang.md) · [noExceptionIff / positiveIffPresent / ruleIffPresent / unrestrictedIffDNE / scopesWithSubjects / scopesWithoutSubjects / outsideAndTestable / emptyPenCounterexample / whitePens / blackPenCounterexample / mixedPenCounterexample / countIffSameSize / unknownCountWithWitness / unknownCountWithZero](LeanPhi/Mozi/JingShang.lean)
 
 <a id="mozi-jing-xia"></a>
 
@@ -2358,9 +2404,9 @@
 
 ### A10 《形而上学》
 
-`aristotle-metaphysics` · 延伸 · **待校读**
+`aristotle-metaphysics` · 延伸 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译。对照 Ross 校本希腊文](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见
 
 **待核原文推断（节述）**
 
@@ -2374,17 +2420,52 @@
 
 关键词　不矛盾律、同一性、时间、方面
 
+**可推出**　若相反的意见是同一个人所持的相反状态，原文的两条条件可以排除兼信。没有肯定也可能只是悬置。只凭对象的属性不能同真，不能排除有人同时持有两个内容相反的判断。
+
+[研读笔记](studies/aristotle-metaphysics.md) · [noJoint / noMistake / pairExclusionIff / board / suspension / contentsOnly](LeanPhi/Aristotle/Belief.lean)
+
+<a id="aristotle-choice-taste"></a>
+
+### A10B 《形而上学》
+
+`aristotle-choice-taste` · 延伸 · **待独立复核**
+
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译。对照 Ross 校本希腊文](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 4 章 1008b12–27，尤其是 18–23 行从择优到判断人和甜味
+
+**待核原文推断（节述）**
+
+- P1　人会去麦加拉而不留在家中，遇井会避开。他认为一项较好，另一项并不较好。
+- P2　人认为饮水、见人较好，便去追求这些事。他没有同样地追求和判断一切。
+- P3　如果同一事物同样是人又不是人，他本应同样对待一切。
+- C　他也必须认为这个是人、那个不是人，这个甜、那个不甜。
+
+**即便已经能识别人和非人，择优避险和追求饮水见人能否保证同一个人也肯定某物甜、另一个东西不甜？**
+
+保持行动、评价、人的分类和食物的实际味道不变，只改变是否尝过甜食并判断它甜。对照 1008b25–27 只要求至少对好坏有确定判断的结语。
+
+关键词　不矛盾律、实践判断、甜味、必然性
+
+**不能推出**　若 1008b18–20 要求行动者实际作出两组判断，即使他避井、寻水、见人并认得人和非人，仍可能只判过水和清汤不甜，未判断过任何东西甜。若甜味只是例子，段末至少有好坏之分的结论仍成立。
+
+[研读笔记](studies/aristotle-choice-taste.md) · [contrastIffPositive / practicalLimit / choices / accurate / tasteIff / tasteCounterexample / sameChoices](LeanPhi/Aristotle/ChoiceTaste.lean)
+
 <a id="aristotle-ethics"></a>
 
-### 《尼各马可伦理学》
+### A11 《尼各马可伦理学》
 
 `aristotle-ethics` · 延伸 · **待校读**
 
-亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html>) · 第二卷第 6 章，训练者分配食物的例子
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html>) · 第二卷第 6 章 1106a26–b7，训练者分配食物的例子及紧随其后的技艺通则
 
-**相对于人的适量能否定义成两个极端的算术平均？**
+**待核原文推断（节述）**
 
-把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。
+- P1　在数目上，6 距 10 和 2 一样远。相对于人的适量则既不过多也不过少。
+- P2　6 份对米洛可能太少，对初学者可能太多。跑步和摔跤也有类似情形。
+- C　每一种技艺的行家都避免过多和过少，追求并选择相对于我们的适中。
+
+**相对于人的适量能否定义成两个极端的算术平均？训练例子能支持关于每种技艺的通则吗？**
+
+把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。再检验从训练到每种技艺的范围变化，区分例证与证明。A04 另查从技艺到德性的过渡。
 
 关键词　德性、中道、相对性
 
@@ -2538,7 +2619,7 @@
 
 ## 休谟
 
-逐步检验休谟从经验到因果、预期或规范的推断。区分作者承认的例外、论证缺口和解释者提出的加强。
+以休谟全集为范围，逐段核对前提能否支持结论。区分作者主张、对话人物、经验报告与读者追问，修补另列。
 
 [书目数据](catalog/hume.json) · [回到总览](#哲学原典研究总览)
 
@@ -2833,6 +2914,238 @@
 **不能推出**　保持人工制品经验不变，世界中同一种功能配合对类人原因的支持可以升高、持平或下降。若接受证据方向可跨域保留，方向才确定。检验的是克里安西斯的类推，未计为休谟本人的缺口。
 
 [研读笔记](studies/hume-dialogues.md) · [direction / threeExtensions / notCertain / notForced / transport / weakerThanMatching](LeanPhi/Hume/Analogy.lean)
+
+<a id="hume-preservation"></a>
+
+### 《宗教的自然史·信仰的保存》
+
+`hume-preservation` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/1#7>) · N 1.7–8，Bea 36 起，连读第 5–6 段，参看 N 8.1–2
+
+**待核原文推断（节述）**
+
+- P1　假定最初人们因考察自然秩序而信奉一位至上者，同一论据明白到足以使大众信服。
+- P2　创立并证明学说比支持和保留它更难。
+- C　在这个起源假设下，人们绝不可能放弃这种信仰而转向多神信仰。
+
+**一条理由容易理解、保存旧说比创立它容易，足以排除原先信服的人后来放弃它吗？**
+
+比较同一论据反复受到注意和后来不再受到注意的情形。单独查第 8 段是否已断言结果。
+
+关键词　保存、理由、注意、模态
+
+**不能推出**　同样的论据足以保留信仰，不能由此排除人们后来改信。第 8 段明确另给浅显论据保证保存的断言，接受它和深奥论据不能普及的分支，条件推理成立。
+
+[研读笔记](studies/hume-preservation.md) · [canKeep / lapse / easeInsufficient / dilemma / sustained](LeanPhi/Hume/Preservation.lean)
+
+<a id="hume-mixture"></a>
+
+### 《论激情·希望与恐惧的组成》
+
+`hume-mixture` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/p/1#12>) · P 1.8–12、1.21–24，Bea 3–6，尤其第 12 段的棱镜类比
+
+**待核原文推断（节述）**
+
+- P1　对同一事件，想象在正反两面间摆动，分别激起瞬间的喜与悲。
+- P2　增减不利机会时，恐惧和希望的表现随之改变，两端分别趋向纯悲与纯喜。
+- C　第 12 段将这种变化作为希望与恐惧由喜悲混合而成的证据，第 23 段明确主张二者同时在场。
+
+**改变不利机会时，感受从快乐经希望和恐惧转入悲伤，这能单独证明喜悲在同一时刻共存吗？**
+
+让同时混合与先后出现的两种过程产生同样的报告，另查第 10 段的余振说明和第 23 段的共存主张。
+
+关键词　情感、混合、观察、类比
+
+**读者追问**　两种过程可以有相同的喜悲合计，一种交替，另一种共存。把观察限为合计是读者所加，第 10 段还诉诸情感消退较慢，本项不计入发现。
+
+[研读笔记](studies/hume-mixture.md) · [sameReports / apart / indistinguishable / persistence](LeanPhi/Hume/Mixture.lean)
+
+<a id="hume-beforebirth"></a>
+
+### 《论灵魂不朽·生前与死后的切身关系》
+
+`hume-beforebirth` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，苏格兰国家图书馆藏《四篇论文》校样，按网站段落编号](<https://davidhume.org/texts/is#6>) · IS 6，Mil 592，连读第 4–7 段
+
+**待核原文推断（节述）**
+
+- P1　按自然常程，不假定新的外力干预，休谟主张不灭者也不生成，因而不朽的灵魂在出生前已经存在。
+- P2　假定先前的存在状态与我们毫无关系。
+- C　后来的存在状态也与我们毫无关系。
+
+**即使承认不朽的灵魂先于出生就存在，生前状态与我无涉能推出死后也与我无涉吗？**
+
+保持同一承载者，不改变自然规律，只改变相邻阶段的记忆传递。区分存在与关切。
+
+关键词　不朽、同一、关切、时间
+
+**不能推出**　同一灵魂可以始终存在，心理痕迹只在出生时中断。按心理延续理解关切，生前无涉不能排除死后有涉。
+
+[研读笔记](studies/hume-beforebirth.md) · [asymmetricTrace / existenceInsufficient / matchedResets / bothDisconnected](LeanPhi/Hume/Concern.lean)
+
+<a id="hume-chiefs"></a>
+
+### 《英国史·不列颠部族与首领的权力》
+
+`hume-chiefs` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1778 年本，按网站段落编号](<https://davidhume.org/texts/h/1#3>) · H 1.3，连读第 1–5 段，旁参 H App.1 开头
+
+**待核原文推断（节述）**
+
+- P1　不列颠人分成小部族，尚武，财产只有武器和牲畜。
+- P2　休谟把结论限在他们已经爱好自由之后，同段还写到各邦内部有派系。
+- C　在这些条件下，王公或首领不可能在他们之上建立专制权力。
+
+**小部族尚武、财产只有武器和牲畜且喜爱自由，能排除首领建立专制权力的可能吗？**
+
+保持总兵力、财产和自由偏好不变，检验派系能否联合反抗对结论的影响。
+
+关键词　专制、自由、派系、协调
+
+**不能推出**　两派各自持械、愿意反抗，总力也超过卫队。若不能同时出动，首领仍可逐一压服。此例只检验用武力反复迫使各派服从的能力。
+
+[研读笔记](studies/hume-chiefs.md) · [separated / armsInsufficient / united](LeanPhi/Hume/Chiefs.lean)
+
+<a id="hume-exceptions"></a>
+
+### 《宗教的自然史·无宗教民族与无一例外》
+
+`hume-exceptions` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/0#1>) · N 0.1、1.4，Bea 33–34，对读导言与第一节
+
+**待核原文推断（节述）**
+
+- P1　若旅行者和历史学家的记述可信，就有民族没有任何宗教情感。
+- P2　第一节把无一例外的断言用于休谟在美洲、非洲和亚洲点名的一类部族。
+- C　两处话是否矛盾是读者的交叉检验。休谟在导言实际要排除的是宗教观念源于遍及所有民族的原初本能。
+
+**导言有条件地接受无宗教民族的报道，第一节说偶像崇拜无一例外。这两句话是否已经冲突？**
+
+接受报道仍分别测试两种论域。要求给出一个既属于断言范围又没有宗教情感的见证，再判两句冲突。
+
+关键词　矛盾、论域、量词、见证
+
+**读者追问**　报道即便可信，无宗教民族也可能在第一节断言的范围外。一个范围内的无宗教见证才足以给出冲突。这是交叉检验，不计为作者的矛盾。
+
+[研读笔记](studies/hume-exceptions.md) · [compatible / outside / overlapConflict / excludesPrimary](LeanPhi/Hume/Exceptions.lean)
+
+<a id="hume-abstract-custom"></a>
+
+### 《人性论摘要·习惯的唯一性》
+
+`hume-abstract-custom` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1740 年本，按网站段落编号](<https://davidhume.org/texts/a#15>) · A 11–16，SBN 650–652，亚当与台球
+
+**排除演绎和以过去为根据的证明，能排除习惯以外的全部预期来源吗？**
+
+列出实际被排除的机制，检查第 15 段的唯一性。
+
+关键词　习惯、归纳、排他
+
+<a id="hume-letter-cause"></a>
+
+### 《一位绅士给爱丁堡友人的信·驳第二项指控》
+
+`hume-letter-cause` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1745 年本，按网站段落编号](<https://davidhume.org/texts/l#26>) · L 26–29，Nor 426–427
+
+**否认因果原则的某种证明等于否认原则本身吗？这一推断出自谁？**
+
+分开指控与答辩，比较相信原则但不承认其可直观把握的情形。
+
+关键词　因果、证明、归属
+
+<a id="hume-appendix-unity"></a>
+
+### 《人性论·附录中的知觉联系》
+
+`hume-appendix-unity` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1740 年本，按网站段落编号](<https://davidhume.org/texts/t/app#21>) · T App.20–21，SBN 635–636
+
+**知觉各自独立和心灵从未察觉实在联系能同时成立吗？休谟还要求解释什么？**
+
+区分两命题相矛盾与两命题不足以说明统一性。
+
+关键词　同一、知觉、矛盾
+
+<a id="hume-taste-judge"></a>
+
+### 《论趣味的标准·评判者的资格》
+
+`hume-taste-judge` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/empl1/st#23>) · ST 23–25，Mil 241–242
+
+**识别合格批评家是否必须先接受由他们裁定的标准？**
+
+逐条回查资格的独立依据。只有出现回到原结论的依赖链才报循环。
+
+关键词　趣味、标准、循环
+
+<a id="hume-contract-exit"></a>
+
+### 《论原始契约·离开的自由》
+
+`hume-contract-exit` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/empl2/oc#24>) · OC 23–25，Mil 475 附近
+
+**穷工匠留在本国何时才表示默许？休谟在为谁的推断举反例？**
+
+比较有合法离境权和确有条件移居的两位工匠，注明对手立场。
+
+关键词　同意、自由、反例
+
+<a id="hume-trade-balance"></a>
+
+### 《论贸易平衡·一夜间改变货币量》
+
+`hume-trade-balance` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/empl2/bt#9>) · BT 9–11，Mil 311–312
+
+**一次剧烈偏差将被纠正，能推出同一机制会预防逐渐累积的偏差吗？**
+
+构造只在偏差越过门槛后才有反应的贸易流，核对第 11 段的限制语。
+
+关键词　贸易、货币、反事实
+
+<a id="hume-religion-return"></a>
+
+### 《宗教的自然史·信仰的往复》
+
+`hume-religion-return` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/8#1>) · N 8.1–2，Bea 58 起，对读 N 1.7–8
+
+**从一神信仰回到偶像崇拜的倾向，与第一节的排除判断讨论同一类信仰吗？**
+
+检查从赞颂升格和从自然结构推论两种起源是否重合。
+
+关键词　宗教、论域、矛盾
+
+<a id="hume-dialogues-remote"></a>
+
+### 《自然宗教对话录·遥远的类比》
+
+`hume-dialogues-remote` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1779 年初版，按网站段落编号](<https://davidhume.org/texts/d/12#33>) · D 12.32–34，KS 226–228
+
+**斐洛附条件承认的相似性足够支持克里安西斯在第二部分的具体推断吗？**
+
+保存说话者与条件句，分别检验相似、设计者属性与实际推论。
+
+关键词　类比、宗教、条件
 
 <a id="madhyamaka"></a>
 

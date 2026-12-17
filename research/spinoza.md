@@ -12,6 +12,8 @@
 
 [原典初读总表](../studies/spinoza-corpus.md) · [往来书信](../studies/spinoza-letters.md) · [四部著作对读](../studies/spinoza-reading.md) · [《伦理学》五部](../studies/spinoza-ethics-reading.md) · [三部论著](../studies/spinoza-treatises-reading.md)
 
+《笛卡尔哲学原理》与《形而上学思想》查斯宾诺莎编写的证明。论证的编写与对笛卡尔学说的认同须分开。通信中的来信异议按发信人归属。
+
 ## 待校读的原文与问题
 
 当前目录的选题均已有研读笔记。独立复核进度另列，后续问题见[任务表](../TASKS.md)。

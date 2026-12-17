@@ -6,15 +6,22 @@
 
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
+**[近五十年的分析哲学论文](research/analytic50/README.md)**　以 Lean 形式化原推理，检验并定位逻辑错误。只用原文依据，不补前提，不做修复。[Nencha 第 5 节](studies/analytic-nencha-criteria.md)的字面小结有反例，[第 3 节](studies/analytic-nencha.md)的分类成立。
+
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
-[休谟研究内容与进度](research/hume.md)列出各篇的前提、结论和判定。第一轮的 12 个单元已有 Lean 检验。下表的追问留给复核与后续研究。
+休谟以[全集](research/hume-corpus.md)为目标。首轮 12 题已有 Lean 检验。[逐题研究内容](research/hume.md)列出后续选题、已有判定及复核状态。书信、散篇和异本见[补遗](research/hume-supplements.md)。从[《摘要》A 11–16](https://davidhume.org/texts/a#15)查起，排除几种证明，能否推出只有习惯让人预期未来？用 `python scripts/phi.py next --group hume --stage source` 取得当前待校读题。
 
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
 | [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-preservation](studies/hume-preservation.md) | N 1.7 的保存能力不能保证以后仍据此信服 | 第 8 段的浅显与深奥是否穷尽所有传播方式？ |
+| [hume-exceptions](studies/hume-exceptions.md) | N 0.1 与 1.4 可以同时为真，尚缺范围内的无宗教见证 | 原初本能普遍是否意味着处处都有实际信仰？ |
+| [hume-mixture](studies/hume-mixture.md) | P 1.12 的合计读数可来自交替或共存，读者所加的测量限制另列 | 第 10 段如何保证上一次情感尚未消退？ |
+| [hume-beforebirth](studies/hume-beforebirth.md) | IS 6 的同一灵魂可以只在出生时中断心理联系 | 若“关乎”指当下的利害，两个时间方向还对称吗？ |
+| [hume-chiefs](studies/hume-chiefs.md) | H 1.3 中各派持械而不能合力时，首领仍能逐一压服 | 原文是否另有协调反抗的制度条件？ |
 | [hume-identity](studies/hume-identity.md) | T 1.4.6.20 可以承认发生过遗忘的经历，记忆两端未确定中间的具体事件 | 附录第 20–21 段质疑的联系，能否与第 19 段的因果系统区分？ |
 | [hume-motivation](studies/hume-motivation.md) | T 2.3.3.2–4 明列反向冲动条件。纠正手段判断可以让人停手 | 第 8 段以后，如何独立识别平静的欲求？ |
 | [hume-ought](studies/hume-ought.md) | T 3.1.1.27 的观察不能独自排除比较标准。循注 67 回查理性的能力与职权 | T 2.3.3.4 的职分一词是否已经包含可履行的要求？ |
@@ -36,6 +43,7 @@
 | [M09](studies/mozi-jianai-parents.md) | 《兼爱下》只救对方本人，也可能得到惠及自己双亲的回报 | “报”是否限定为双方双亲之间同类照料的回报？ |
 | [M10](studies/mozi-daqu.md) | 《大取》断指存腕比失腕多保住东西，比未遇险仍少一指。两种判断相容 | 若两项损失互不包含，原文还有什么比较依据？ |
 | [M11](studies/mozi-daqu-necessity.md) | 《大取》若同一次选择既取大利又取小害，后段两条通则对是否不得已给出相反判断 | “非”否定每一次还是否定一概如此？后段取大是否限于新得？ |
+| [M12](studies/mozi-jing-shang.md) | 《经上》没有非白马不能保证有白马。已知没有反例且可判色时，有正例恰好要求圈中有马 | 空圈里能否说马尽白？否定整句时仍需有马吗？[独立校读单](research/mozi-review/M12.md) |
 | [M01](studies/mozi-m01.md) | 否定的必要条件成立，查几匹是读者另问 | 相邻的爱人和乘马两例，能否交换两处肯定句的量词范围？ |
 | [S01](studies/spinoza-s01.md) | 已有 H1′ 和区分模型 | 再限于 y 为实体，能否继续放宽条件？ |
 | [S05](studies/spinoza-s05.md) | 整数链上已比较三种内容划分 | 改用两条互不相连的链，能否兼顾涉及的传递性与 I.3 的非空前件？ |
@@ -61,7 +69,9 @@
 | <a id="s26"></a>[S26 · 赌注换手](studies/spinoza-s26.md) | 信 38 的例子保持第三方在每种胜局下的净得 | 若重复猜中同一候选，猜测次数还能当作覆盖的结果数吗？ |
 | <a id="s27"></a>[S27 · 球形与设准](studies/spinoza-s27.md) | 《笛卡尔哲学原理》III.1 已有非球形设准，须与另给的几何理由分开 | III.2 从形状变化推到更小部分又用到哪些条件？ |
 | [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
-| [A10](LIBRARY.md#aristotle-metaphysics) | 《形而上学》IV.3，待查对象的相反属性与人的相反意见 | 1005b19–32 的“相信”和“说出”如何区别？意见相反能否排除同时持有它们？ |
+| [A11](LIBRARY.md#aristotle-ethics) | 《尼各马可伦理学》II.6，待查从食量、跑步和摔跤到每种技艺 | 1106a26–b7 的六份食物说明了什么？前面的例子能否推出每一门技艺的行家都追求相对于人的适量？ |
+| [A10B](studies/aristotle-choice-taste.md) | 《形而上学》IV.4，避井、寻水、见人仍不保证实际判过某物甜 | 1008b18–23 的“必须”逐项要求两组判断，还是用甜味举例说明人至少有所区分？ |
+| [A10](studies/aristotle-metaphysics.md) | 《形而上学》IV.3，若意见指人所持的状态，两项明文条件排除兼信 | 《解释篇》14 对相反意见的讨论能否支持这种读法？1005b26–31 对状态的排斥是否另有根据？ |
 | [A09](studies/aristotle-refutations.md) | 《辨谬篇》5，作者已反驳由地湿断定下雨。两条前提均可为真且公认 | 第 2 章的前提要求和第 11 章对推理外观的要求是否限于同一种对话？ |
 | [A08](studies/aristotle-topics.md) | 《论题篇》I.1，若有一条实际在用的浅表前提，分类和排除条件足以推出存在例外 | 100b26–101a1 的表象指公认程度还是可接受性？哪一条前提能独立显示这种情形？ |
 | [A07](studies/aristotle-posterior.md) | 《后分析篇》I.13，行星例的两次推理都有效。交换中项无法提供起点或判定原因 | 原文对归纳或感知的说明具体覆盖哪个前提？ |
