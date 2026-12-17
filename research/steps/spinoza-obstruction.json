@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ethics-i-11-same-nature",
+    "speaker": "斯宾诺莎",
+    "attribution": "原文推断",
+    "force": "在场的同本性实体足以承认有神",
+    "tags": ["同一", "存在", "分类"],
+    "premises": {
+      "P2": {"kind":"明说","text":"@P2"},
+      "D6": {"kind":"解释","text":"完整神性描述包括所有表达实体本质的属性，候选项未必在场。"},
+      "I5": {"kind":"解释","text":"I.5 禁止共享属性的不同实体同时在场。"},
+      "I10": {"kind":"上下文","text":"按 I.10 附释，每个实体至少有一项本质属性。"},
+      "R1": {"kind":"解释","text":"同本性只须共享一项属性。"},
+      "R2": {"kind":"解释","text":"同本性指两方属性清单逐项相同。"},
+      "H1": {"kind":"修补","text":"共享一项属性的实体有完全相同的属性清单。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P2","D6","I5","I10","R1"],"reading":"同本性实体 k 在场，共享 0 却缺少 1。连某个符合完整描述者存在也得不到。","result":"不能推出","ref":"LeanPhi/Spinoza/Obstruction.lean#partialOverlap"},
+      {"id":"equal","kind":"改读","base":"main","inputs":["P2","D6","R2"],"reading":"只要清单逐项相同，在场实体自身就符合完整描述，无须先认定对象同一。","result":"可推出","ref":"LeanPhi/Spinoza/Obstruction.lean#byProfile"},
+      {"id":"whole","kind":"修补","base":"main","inputs":["P2","D6","I10","R1","H1"],"reading":"由 H1 完成属性转移。I.5 的共存唯一性不参与此证。","result":"可推出","ref":"LeanPhi/Spinoza/Obstruction.lean#withWhole"}
+    ]
+  },
+  {
+    "id": "ethics-i-11-removal",
+    "speaker": "读者",
+    "attribution": "读者追问",
+    "force": "把阻止解释为造成另一结果时的条件",
+    "tags": ["因果", "否定", "依赖"],
+    "premises": {
+      "A4": {"kind":"上下文","text":"认识结果涉及认识原因。"},
+      "A5": {"kind":"上下文","text":"无共同内容排除概念涉及。"},
+      "R1": {"kind":"重构","text":"将肯定项 p 和否定项 n 作为不同结果，n 保留 p 的内容并可增加其他内容。"}
+    },
+    "conclusion": "从来源与 p 无共同，能否推出来源不能造成 n？",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["A4","A5","R1"],"reading":"来源可与 n 有共同而与 p 无共同。","result":"不能推出","ref":"LeanPhi/Spinoza/Obstruction.lean#twoTargets"},
+      {"id":"condition","kind":"对照","base":"main","inputs":["A4","A5"],"reading":"一般判据要求每个与 p 无共同者也与 n 无共同，等价关系对所有合规的因果和涉及解释成立。","result":"可推出","ref":"LeanPhi/Spinoza/Obstruction.lean#removalIff"}
+    ]
+  }
+]

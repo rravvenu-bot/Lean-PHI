@@ -1,0 +1,43 @@
+[
+  {
+    "id":"ethics-i-11-reasons",
+    "speaker":"斯宾诺莎",
+    "attribution":"原文推断",
+    "force":"第一段另证在排除内外障碍后的末步",
+    "location":"I.11 第一段 Aliter 末句",
+    "tags":["因果","存在","否定","模态"],
+    "premises":{
+      "P1":{"kind":"明说","text":"神若不存在，必有在本性之内或之外的理由。"},
+      "P2":{"kind":"明说","text":"若理由在内，将包含矛盾。"},
+      "P3":{"kind":"让步","text":"接受神的本性无矛盾。"},
+      "I1":{"kind":"让步","text":"暂且接受外因已被排除。外因的同本性支由 S10 另检。"},
+      "R":{"kind":"重构","text":"对各情境的存在判断可以消去双重否定。"}
+    },
+    "conclusion":"神在每个所查情境中存在。",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3","I1","R"],"reading":"只查末步，前两项排除各自的根据仍须另核。","result":"可推出","ref":"LeanPhi/Spinoza/AliterReasons.lean#byReasons"}
+    ]
+  },
+  {
+    "id":"ethics-i-11-power",
+    "speaker":"斯宾诺莎",
+    "attribution":"原文推断",
+    "force":"第二段另证排除只有有限者后的推断",
+    "tags":["分类","存在","模态","否定"],
+    "premises":{
+      "P1":{"kind":"明说","text":"@P1"},
+      "P2":{"kind":"明说","text":"@P2"},
+      "P3":{"kind":"明说","text":"@P3"},
+      "R1":{"kind":"解释","text":"按 D2 以同类可限制性读有限者，D6 区分种类中的无限与绝对无限。"},
+      "R2":{"kind":"解释","text":"I.5 只约束同一情境的共存者，D6 的描述包含一切本质属性。"},
+      "R3":{"kind":"解释","text":"把全部非绝对无限者都算作有限者。"},
+      "S":{"kind":"重构","text":"对存在某个必然存在的绝对无限者这一判断允许消去双重否定。"}
+    },
+    "conclusion":"@C",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3","R1","R2"],"reading":"按同类可限制性读有限者。必然存在者 k 只在自身种类中无限。","result":"不能推出","ref":"LeanPhi/Spinoza/AliterPower.lean#countermodel"},
+      {"id":"first","kind":"对照","base":"main","inputs":["P1","P2"],"reading":"只检验前半步，即可排除必然存在者全都有限。","result":"可推出","ref":"LeanPhi/Spinoza/AliterPower.lean#rejectOnlyFinite"},
+      {"id":"broad","kind":"改读","base":"main","inputs":["P1","P2","R3","S"],"reading":"沿用前半步的否定结论，按宽读法推出存在某个必然存在的绝对无限者。","result":"可推出","ref":"LeanPhi/Spinoza/AliterPower.lean#broadReading"}
+    ]
+  }
+]

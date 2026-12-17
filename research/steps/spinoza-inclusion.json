@@ -1,0 +1,41 @@
+[
+  {
+    "id":"ethics-i-2-inclusion",
+    "speaker":"读者",
+    "attribution":"读者追问",
+    "force":"属性表的包含能否解释概念涉及",
+    "tags":["依赖","同一","方向"],
+    "premises":{
+      "P1":{"kind":"明说","text":"I.2 证明中相异实体的概念互不涉及。"},
+      "P2":{"kind":"解释","text":"属性不同指清单至少一项有别，共同限于本质属性。"},
+      "H":{"kind":"重构","text":"概念涉及按属性表包含解释。"},
+      "A5":{"kind":"上下文","text":"无共同内容排除概念涉及。"},
+      "D4":{"kind":"解释","text":"理智认作本质属性的正是表中各项。"},
+      "R":{"kind":"重构","text":"对属性归属可以消去双重否定。"}
+    },
+    "conclusion":"若一项属性有别，实体就不能共享任何属性。",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","P2","H","A5","D4"],"reading":"两张清单各有一项专属属性，仍可共享另一项。第三个实体使 A5 有非空前件。","result":"不能推出","ref":"LeanPhi/Spinoza/Inclusion.lean#overlapWithoutInvolvement"},
+      {"id":"equivalent","kind":"对照","base":"main","inputs":["P2","R"],"reading":"检验上述结论的一般形式与共享一项即整表相同的等价性。","result":"可推出","ref":"LeanPhi/Spinoza/Inclusion.lean#secondIffWhole"}
+    ]
+  },
+  {
+    "id":"ethics-i-11-inclusion",
+    "speaker":"读者",
+    "attribution":"读者追问",
+    "force":"给定在场实体时检验指定候选 g 是否在场",
+    "tags":["存在","同一","依赖"],
+    "premises":{
+      "P1":{"kind":"解释","text":"不同实体的概念互不涉及，范围包括未实现的候选项。"},
+      "D6":{"kind":"解释","text":"g 是实体候选且拥有任一实体的全部属性。"},
+      "P2":{"kind":"让步","text":"确有一个在场实体。"},
+      "R":{"kind":"重构","text":"g 在场这一判断允许消去双重否定。"},
+      "H":{"kind":"重构","text":"拥有另一实体的全部属性，就会涉及该实体的概念。"}
+    },
+    "conclusion":"g 在场。",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","D6","P2","R","H"],"reading":"若 g 缺席，便与在场者不同。D6 与 H 会使 g 的概念涉及对方。","result":"可推出","ref":"LeanPhi/Spinoza/Inclusion.lean#presentFromCoverage"},
+      {"id":"without","kind":"删除","base":"main","inputs":["P1","D6","P2","R"],"reading":"g 具有 k 的全部属性却不涉及它。k 在场而 g 缺席，缺席在此模型中是确定的。","result":"不能推出","ref":"LeanPhi/Spinoza/Inclusion.lean#coverageWithoutInvolvement"}
+    ]
+  }
+]
