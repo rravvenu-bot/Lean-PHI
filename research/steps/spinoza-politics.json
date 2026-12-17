@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tp-ii-5-appetite",
+    "speaker": "斯宾诺莎",
+    "attribution": "原文推断",
+    "force": "自然权利能否仅以理性为限",
+    "tags": ["分类","依赖"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "R1": {"kind":"解释","text":"考察 §5 提出的假设，即人只按理性生活，绝不作别的努力。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1","P2"],
+        "reading": "出于愤怒撕毁需要的笔记仍属自然作用。只按理性限定会排除这次行动。",
+        "result": "可推出"
+      },
+      {
+        "id": "reason",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["P1","R1"],
+        "reading": "若人确实全按理性生活，就得不到超出理性范围的行动。该假设被 §5 明确区分于现实。",
+        "result": "不能推出"
+      }
+    ]
+  }
+]

@@ -30,12 +30,14 @@
       "D6":{"kind":"解释","text":"g 是实体候选且拥有任一实体的全部属性。"},
       "P2":{"kind":"让步","text":"确有一个在场实体。"},
       "R":{"kind":"重构","text":"g 在场这一判断允许消去双重否定。"},
-      "H":{"kind":"重构","text":"拥有另一实体的全部属性，就会涉及该实体的概念。"}
+      "H":{"kind":"重构","text":"拥有另一实体的全部属性，就会涉及该实体的概念。"},
+      "I10":{"kind":"上下文","text":"I.10 及附释允许每一属性不借助其他属性而被构想。"}
     },
     "conclusion":"g 在场。",
     "tests":[
       {"id":"main","kind":"原检","inputs":["P1","D6","P2","R","H"],"reading":"若 g 缺席，便与在场者不同。D6 与 H 会使 g 的概念涉及对方。","result":"可推出","ref":"LeanPhi/Spinoza/Inclusion.lean#presentFromCoverage"},
-      {"id":"without","kind":"删除","base":"main","inputs":["P1","D6","P2","R"],"reading":"g 具有 k 的全部属性却不涉及它。k 在场而 g 缺席，缺席在此模型中是确定的。","result":"不能推出","ref":"LeanPhi/Spinoza/Inclusion.lean#coverageWithoutInvolvement"}
+      {"id":"without","kind":"删除","base":"main","inputs":["P1","D6","P2","R"],"reading":"g 具有 k 的全部属性却不涉及它。k 在场而 g 缺席，缺席在此模型中是确定的。","result":"不能推出","ref":"LeanPhi/Spinoza/Inclusion.lean#coverageWithoutInvolvement"},
+      {"id":"tenth","kind":"回查","base":"without","inputs":["P1","D6","P2","R","I10"],"reading":"保留各项属性可单独构想，仍未得到两个实体间的概念涉及。这一回查只据文本。","result":"不能推出"}
     ]
   }
 ]

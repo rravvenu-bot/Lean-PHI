@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ttp-xx-petition",
+    "speaker": "斯宾诺莎",
+    "attribution": "原文推断",
+    "force": "理性提议与服从公共决定的相容性",
+    "tags": ["分类","方向","模态"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1","P2"],
+        "reading": "守法者公开请求废法而把决定权交还共同权力，并未擅自使法令失效。",
+        "result": "可推出"
+      }
+    ]
+  },
+  {
+    "id": "ttp-xx-silence",
+    "speaker": "读者",
+    "attribution": "读者追问",
+    "force": "从服从到不得公开反对",
+    "tags": ["方向","模态"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"}
+    },
+    "conclusion": "服从共同决定的公民不得公开请求废止现行法律。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1"],
+        "reading": "若主张必须服从就一概不许发言，守法提议者是作者的反向实例。",
+        "result": "不能推出"
+      }
+    ]
+  }
+]

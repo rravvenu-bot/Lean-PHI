@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ethics-v-42-degree",
+    "speaker": "斯宾诺莎",
+    "attribution": "原文推断",
+    "force": "V.42 第二段的程度比较",
+    "tags": ["方向","比较","依赖"],
+    "premises": {
+      "P1": {"kind":"明引","text":"@P1"},
+      "P2": {"kind":"明引","text":"@P2"},
+      "R1": {"kind":"上下文","text":"按 V.31 附释，第三种认识能力越高，便越完善而有福。"},
+      "H1": {"kind":"修补","text":"两种程度可比较，理解相同则享有相同，理解较少则享有不更高。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1","P2"],
+        "reading": "两心灵有同等理解，都得到这种喜悦，享有程度仍可能有别。",
+        "result": "不能推出"
+      },
+      {
+        "id": "forward",
+        "kind": "补充",
+        "base": "main",
+        "inputs": ["P1","P2","R1"],
+        "reading": "增设两项程度都更高的第三人，让正向比较有实例，仍未排除甲乙。",
+        "result": "不能推出"
+      },
+      {
+        "id": "scale",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1","P2","H1"],
+        "reading": "排除理解相等和理解更少两种情形，得到所求的严格比较。",
+        "result": "可推出"
+      }
+    ]
+  },
+  {
+    "id": "ethics-v-42-exercise",
+    "speaker": "读者",
+    "attribution": "读者追问",
+    "force": "能力是否保证每一次实绩",
+    "tags": ["模态","量词"],
+    "premises": {
+      "P1": {"kind":"明说","text":"享有至福使人能节制欲望。"},
+      "R1": {"kind":"解释","text":"能力是在相应条件下能做到。"}
+    },
+    "conclusion": "每一次实际上都节制了欲望。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1","R1"],
+        "reading": "两次外因不同，一次实际做到，另一次受到较强诱因影响。",
+        "result": "不能推出"
+      }
+    ]
+  }
+]

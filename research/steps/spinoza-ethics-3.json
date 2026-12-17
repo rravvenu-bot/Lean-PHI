@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ethics-iii-6-persevere",
+    "speaker": "斯宾诺莎",
+    "attribution": "原文推断",
+    "force": "III.6 从相反到自存努力的强度",
+    "tags": ["因果","否定","模态"],
+    "premises": {
+      "P1": {"kind":"明引","text":"@P1"},
+      "P2": {"kind":"明引","text":"@P2"},
+      "P3": {"kind":"明引","text":"@P3"},
+      "R1": {"kind":"解释","text":"努力只要求无外因中止时继续存在，中止计作毁灭。"},
+      "R2": {"kind":"解释","text":"努力要求一种实际妨碍致毁原因的作用。"},
+      "I36": {"kind":"上下文","text":"即使接受 I.36，每一物的本性也只须有某种结果。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1","P2","P3"],
+        "reading": "III.5 排除在同一方面同在。III.6 是否把相对理解为主动的反作用仍待判。",
+        "result": "尚未判定"
+      },
+      {
+        "id": "continuance",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["P2","R1"],
+        "reading": "按 III.8 回引的延续读法，无外因而中止会与 III.4 冲突。",
+        "result": "可推出"
+      },
+      {
+        "id": "resistance",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["P1","P2","P3","R2","I36"],
+        "reading": "无反馈的装置发出脉冲却不妨碍切断，连有结果也未给出保护方向。",
+        "result": "不能推出"
+      }
+    ]
+  }
+]

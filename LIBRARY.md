@@ -1,6 +1,6 @@
 # 哲学原典研究总览
 
-[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [笛卡尔研究内容](research/descartes.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
+[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [笛卡尔研究内容](research/descartes.md) · [斯宾诺莎研究内容](research/spinoza.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
 
 > **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
 
@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 30 · **机验反例** 34 · **未经证明的隐含前提** 18
+**可定位的论证缺口** 33 · **机验反例** 34 · **未经证明的隐含前提** 18
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -280,13 +280,34 @@
 - 未经证明的隐含前提　若乙的观念以这里的意义依赖甲的观念，事物甲和乙之间也必有相应的因果联系。
 - 范围　限明引和逐对双向一致的读法。前向保持可证。附释的一物两种表达另作检验。
 
+### 斯宾诺莎《伦理学·第四部》 · IV.7 证明以第四部公理支持实际起作用的相反状态更强
+
+由任一事物都有更强的可能毁灭者，认定消除原情感时必有更强的相反情感参与。　[原文](<https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus>) · [笔记](studies/spinoza-s13.md) · [单元](#spinoza-ethics-4)（待形式化）
+
+- 论证缺口　能毁掉原状态的更强者可以未介入。身体的外部条件改变后，实际替换原状态的相反状态未必有更大的持续力量。
+- 范围　文本分析，未机验。只按作用前可比较的持续力量检验必要条件。若以胜出定义较强，须另查是否发生直接较量。逆向充分性不计。
+
+### 斯宾诺莎《伦理学·第五部》 · V.42 证明第二段引 V.32，从更享有至福到理解更多
+
+以第三种认识带来伴随神为因的喜悦，推出享有这种爱越多的心灵理解也越多。　[原文](<https://la.wikisource.org/wiki/Ethica/Pars_quinta_-_De_potentia_intellectus_seu_de_libertate_humana>) · [笔记](studies/spinoza-s14.md) · [单元](#spinoza-ethics-5)（待形式化）
+
+- 论证缺口　两心灵可以理解同样多，都由理解得到这种喜悦，享有程度却不同。V.32 未单独规定两种程度的对应关系。
+- 范围　文本分析，未机验。限于 V.32 这条明引。若 V.33、V.36 附释及 V.40 使两种程度共用同一尺度，则应撤去此情境。每次实际节制是读者另问。
+
+### 斯宾诺莎《政治论》 · 《政治论》第十一章 §4，从既往先例和能力差异到平等共治不可能
+
+由作者主张的既往没有先例和天赋能力不等，经必然从属，推出男女不可能平等共治。　[原文](<https://la.wikisource.org/wiki/Tractatus_Politicus#CAPUT_XI>) · [笔记](studies/spinoza-s18.md) · [单元](#spinoza-joint-rule)（待形式化）
+
+- 论证缺口　即便接受能力不等，仍可让两人都能胜任并各有实际有效的一票。没有先例并未给出在任一制度下都必然从属的根据。
+- 范围　文本分析，未机验。只查实际共同决定的可能性。前半的否定后件推断可以保留。历史概括仅作让步，末段能否不损害和平另查。
+
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1343 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1344 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 40 · **已复核** 0
+**待校读** 1297 · **待形式化** 7 · **待独立复核** 40 · **已复核** 0
 
-**原文、译本或选集** 1200 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1201 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -302,7 +323,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 160 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 150 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 151 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -455,7 +476,7 @@
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
 | [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 6 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
-| [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 17 | 11 |
+| [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 18 | 11 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
@@ -700,11 +721,18 @@
 
 <a id="spinoza-ethics-3"></a>
 
-### 《伦理学·第三部》
+### S12 《伦理学·第三部》
 
-`spinoza-ethics-3` · 核心 · **待校读**
+`spinoza-ethics-3` · 核心 · **待形式化**
 
 斯宾诺莎 · [维基文库拉丁文，Appuhn 校订本（1913）](<https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum>) · 论情感的起源和性质，命题 4–7，尤其是命题 6 的证明
+
+**待核原文推断（节述）**
+
+- P1　个别事物以确定的方式表达神的力量。
+- P2　没有事物在自身之内有足以毁掉它的原因。
+- P3　就一物能毁灭另一物而言，二者不能在同一主体中共存。
+- C　每一物就自身所能，努力维持自己的存在。
 
 **排除事物自身的毁灭原因，是否已经足以推出它会积极努力维持自身？**
 
@@ -712,13 +740,24 @@
 
 关键词　自存努力、外因、能力、本质
 
+**尚未判定**　III.4 排除无外因的毁灭，III.5 说明不能同在。若自存指持续发挥力量，III.8 支持这种理解。若要推出主动阻碍每个威胁，还须说明作用的方向。
+
+[研读笔记](studies/spinoza-s12.md)
+
 <a id="spinoza-ethics-4"></a>
 
-### 《伦理学·第四部》
+### S13 《伦理学·第四部》
 
-`spinoza-ethics-4` · 核心 · **待校读**
+`spinoza-ethics-4` · 核心 · **待形式化**
 
 斯宾诺莎 · [维基文库拉丁文，Appuhn 校订本（1913）](<https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus>) · 论人的奴役或情感的力量，命题 7 及其推论
+
+**待核原文推断（节述）**
+
+- P1　每个个别事物都有一个更强而且能毁灭它的事物。
+- P2　受动情感有相应的身体状态，其持续力量由外因与自身的相对力量决定。
+- P3　改变身体的原因在身体方面考察，心灵中有相应的观念。
+- C　情感只能由相反且更强的情感抑制或消除。
 
 **出现更强且相反的情感是压制原情感的必要条件，还是也足以保证压制成功？**
 
@@ -726,13 +765,23 @@
 
 关键词　情感、压制、必要条件、充分条件
 
+**不能推出**　IV.7 所引公理保证有较强者能毁掉给定之物，尚未指定实际替换它的状态必较强。若按事前可比较的持续力量读强度，两者可分开。反向的充分性是读者追问。
+
+[研读笔记](studies/spinoza-s13.md)
+
 <a id="spinoza-ethics-5"></a>
 
-### 《伦理学·第五部》
+### S14 《伦理学·第五部》
 
-`spinoza-ethics-5` · 核心 · **待校读**
+`spinoza-ethics-5` · 核心 · **待形式化**
 
 斯宾诺莎 · [维基文库拉丁文，Appuhn 校订本（1913）](<https://la.wikisource.org/wiki/Ethica/Pars_quinta_-_De_potentia_intellectus_seu_de_libertate_humana>) · 论理智的力量或人的自由，命题 42 及证明
+
+**待核原文推断（节述）**
+
+- P1　至福在于对神的理智之爱，这种爱由第三种认识而来。
+- P2　凡以第三种认识理解的东西，都会使人喜悦，并伴有以神为原因的观念。
+- C　心灵越享有这种爱或至福，就理解得越多。
 
 **从享有至福推出能节制欲望，能否进一步推出每次都实际节制了欲望？**
 
@@ -740,13 +789,22 @@
 
 关键词　至福、德性、能力、行动
 
+**不能推出**　V.42 由享有理智之爱更多推向理解更多。V.32 只从理解给出伴有神为因的喜悦。若两种程度按同一尺度确定，须另查。能节制也没有承诺每次实际节制。
+
+[研读笔记](studies/spinoza-s14.md)
+
 <a id="spinoza-intellect"></a>
 
-### 《知性改进论》
+### S15 《知性改进论》
 
-`spinoza-intellect` · 延伸 · **待校读**
+`spinoza-intellect` · 延伸 · **待形式化**
 
 斯宾诺莎 · [维基文库拉丁文，页面未注明底本](<https://la.wikisource.org/wiki/Tractatus_de_intellectus_emendatione%2C_et_de_via_qua_optime_in_veram_rerum_cognitionem_dirigitur>) · 第 19–24 节，四种认识方式与第四比例数的例子
+
+**待核原文推断（节述）**
+
+- P1　两人面对 2、4、3 所求的第四比例数都答 6。
+- C　两人的答案是否必有相同的认识根据？
 
 **两人给出的比例数相同，能否由此判定他们有相同的认识根据？**
 
@@ -754,13 +812,23 @@
 
 关键词　认识方式、比例、证明、直观
 
+**读者追问**　听授、试算、证明和直观都可以给出 6。答案本身不足以确定根据。§24 也容许能给出证明的人直接看出个别比例。对读 II.40 附释二的另一组数。
+
+[研读笔记](studies/spinoza-s15.md)
+
 <a id="spinoza-theology"></a>
 
-### 《神学政治论》
+### S16 《神学政治论》
 
-`spinoza-theology` · 延伸 · **待校读**
+`spinoza-theology` · 延伸 · **待形式化**
 
 斯宾诺莎 · [维基文库拉丁文，第二十章](<https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Caput_XX>) · 第二十章，论移交行动权与保留判断权，继以建议废法的例子
+
+**待核原文推断（节述）**
+
+- P1　公民让出凭私人决定行事的权利，保留判断，法律的废立由共同权力决定。
+- P2　公民只陈述理由，提交裁决，裁决前仍守法，不借机煽动或自行更改规定。
+- C　如此提出废法建议，可以保留共同权力的决定权。
 
 **同意服从共同决定是否也要求放弃公开论证某项决定有误的自由？**
 
@@ -768,19 +836,57 @@
 
 关键词　判断自由、表达、服从、行动权
 
+**可推出**　只就废法决定权而言，提交公开的理性批评并继续守法，没有自行废法。作者另外排除煽动和包含解约行为的表达，不能把判断自由直接扩大为一切言辞都受许可。
+
+[研读笔记](studies/spinoza-s16.md)
+
 <a id="spinoza-politics"></a>
 
-### 《政治论》
+### S17 《政治论》
 
-`spinoza-politics` · 延伸 · **待校读**
+`spinoza-politics` · 延伸 · **待形式化**
 
 斯宾诺莎 · [维基文库拉丁文，页面未注明底本](<https://la.wikisource.org/wiki/Tractatus_Politicus>) · 第二章第 3–5 节，自然权利与力量
+
+**待核原文推断（节述）**
+
+- P1　每个个体的自然权利延伸到其自然力量所及。
+- P2　人也受非理性欲望支配。这些欲望同样是自然的结果，表现人的自然力量。
+- C　人的自然权利不限于按理性指引行动的能力。
 
 **自然权利的范围取决于行动能力本身，还是仅取决于受理性指导的能力？**
 
 设某人确能出于盲目欲望实施一项行动，理性又不支持它。分别按两种标准判断其是否在自然权利范围内。
 
 关键词　自然权利、力量、理性、欲望
+
+**可推出**　接受第二章 §4 的个体尺度及 §5 对欲望的说明，受欲望支配的行动也在自然权利范围内。这不同时给出伦理赞许。§3 如何从神的力量过渡到个体的范围另查。
+
+[研读笔记](studies/spinoza-s17.md)
+
+<a id="spinoza-joint-rule"></a>
+
+### S18 《政治论》
+
+`spinoza-joint-rule` · 延伸 · **待形式化**
+
+斯宾诺莎 · [维基文库拉丁文，页面未注明底本，修订号 133822](<https://la.wikisource.org/wiki/Tractatus_Politicus#CAPUT_XI>) · 第十一章 §§2–4，尤其是 §4 从各国经验到共同治理不可能的断言
+
+**待核原文推断（节述）**
+
+- P1　作者声称，所考察的各国没有男女平等共治或女性统治男性的先例。
+- P2　作者认为，若双方天赋的心志和才智相当，在如此多样的民族中就会找到这两类事例。
+- C　男女平等共治是不可能的。
+
+**即使让步接受作者概括的经验和他提出的条件句，能否从没有先例及能力不等推出共同治理不可能？**
+
+保留既往没有先例的设定。只改变未来任职的准入规则，分开天赋、受教育机会与平等表决权。另查末段和平论据的限定。
+
+关键词　共同治理、制度、自然权利、可能与必然
+
+**不能推出**　让步接受作者的历史概括和条件句，可以用否定后件排除他所说的天赋相当。即便如此，能力不同的成员仍可都胜任并共同决定。末段关于和平代价的理由另查。
+
+[研读笔记](studies/spinoza-s18.md)
 
 <a id="spinoza-regress"></a>
 

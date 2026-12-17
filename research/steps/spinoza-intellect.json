@@ -1,0 +1,43 @@
+[
+  {
+    "id": "tie-23-same-answer",
+    "speaker": "读者",
+    "attribution": "读者追问",
+    "force": "相同答案能否确定认识根据",
+    "tags": ["同一","分类"],
+    "premises": {
+      "P1": {"kind":"重构","text":"@P1"},
+      "P2": {"kind":"上下文","text":"§§23–24 区分传授的算法与证明。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1","P2"],
+        "reading": "二人都得到 6。一个只记得算法，一个从乘积相等推出。",
+        "result": "不能推出"
+      }
+    ]
+  },
+  {
+    "id": "tie-23-induction",
+    "speaker": "读者",
+    "attribution": "读者追问",
+    "force": "§23 例中人的有限试算能否唯一确定通法",
+    "tags": ["归纳","量词"],
+    "premises": {
+      "P1": {"kind":"重构","text":"只在首项为 2 的几组已知答案上试算，结果相符。"}
+    },
+    "conclusion": "凡通过这些试算的算法，在其余例子中也一定给出相同答案。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1"],
+        "reading": "只试首项为 2 的几组，合乎通法也合乎首项不为 2 就答 6 的坏规则。§27 质疑这种认识根据。",
+        "result": "不能推出"
+      }
+    ]
+  }
+]

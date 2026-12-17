@@ -284,8 +284,15 @@ def author_page(author, groups, unit_links, rows):
              " · ".join(f"**{STAGES[k]}** {n}" for k, n in totals.items()), "",
              "待校读列的是问题和检验建议，不能据此断定作者用了这一步。Lean 核查所列前提下的推导，"
              "独立复核还要检查原文归属与假设。", ""]
+    if author == "斯宾诺莎":
+        lines += ["[四部著作对读](../studies/spinoza-reading.md) · "
+                  "[《伦理学》五部](../studies/spinoza-ethics-reading.md) · "
+                  "[三部论著](../studies/spinoza-treatises-reading.md)", ""]
     for studied, heading in [(False, "待校读的原文与问题"), (True, "已有研究的内容与判定")]:
         lines += [f"## {heading}", ""]
+        if not studied and totals["source"] == 0:
+            lines += ["当前目录的选题均已有研读笔记。独立复核进度另列，"
+                      "后续问题见[任务表](../TASKS.md)。", ""]
         for g in selected:
             items = [w for w in g["works"] if ("study" in w) == studied]
             if not items:
@@ -320,7 +327,8 @@ def markdown(groups, units, routes, sections, rows):
     targets = {gid: "" if gid in ORDER else f"library/{section['id']}.md"
                for section in sections for gid in section["groups"]}
     unit_links = {w["id"]: targets[g["id"]] + "#" + w["id"] for g in groups for w in g["works"]}
-    authors = {"aristotle": "亚里士多德", "hume": "休谟", "descartes": "笛卡尔"}
+    authors = {"aristotle": "亚里士多德", "hume": "休谟", "descartes": "笛卡尔",
+               "spinoza": "斯宾诺莎"}
     for slug, author in authors.items():
         pages[f"research/{slug}.md"] = author_page(author, groups, unit_links, rows)
     author_links = " · ".join(f"[{author}研究内容](research/{slug}.md)" for slug, author in authors.items())
