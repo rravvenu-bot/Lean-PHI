@@ -1,6 +1,7 @@
 import LeanPhi.Spinoza.E1P02_08
 
 /-!
+双链模型由 AlexJuris 提交（Lean-PHI #29）。
 S05 后续。把对象标记为两条独立的整数链。
 Ancestor 是由直接边生成的自反传递闭包，因此 content 记录全部先因，
 involves 保留这条可传递的先因关系。两条链的标记从始至终不相等。
@@ -14,6 +15,8 @@ inductive Chain where
   | left
   | right
 
+-- 此处无需自动生成依赖 propext 的构造子单射等式。
+set_option genInjectivity false in
 structure Node where
   chain : Chain
   index : Int
@@ -27,7 +30,7 @@ inductive Ancestor : Node → Node → Prop
   | refl (x : Node) : Ancestor x x
   | step {a b c : Node} : Ancestor a b → edge b c → Ancestor a c
 
-/-- x 涉及 y，当 y 是 x 的一个先因。 -/
+/-- x 涉及 y，当 y 是 x 本身或可回溯到的先因。 -/
 def involves (x y : Node) : Prop := Ancestor y x
 
 /-- 每个对象的内容包含自身和全部由边回溯到的先因。 -/
@@ -59,7 +62,7 @@ theorem a4 : A4 edge involves := by
   intro x y h
   exact Ancestor.step (Ancestor.refl x) h
 
-/-- 只要存在涉及关系，就能用较早对象作为共同内容，故 A5 成立。 -/
+/-- 只要存在涉及关系，就能用被涉及的对象作为共同内容，故 A5 成立。 -/
 theorem a5 : A5 content involves := by
   intro x y apart h
   exact apart ⟨x, Ancestor.refl x, h⟩
@@ -79,29 +82,29 @@ theorem crossDisjoint (i j : Int) :
 theorem crossNoInvolvement (i j : Int) :
     ¬ involves (leftNode i) (rightNode j) := by
   intro h
-  have chainEq := ancestorSameChain h
-  have impossible : Chain.right = Chain.left := by
-    simpa [leftNode, rightNode] using chainEq
-  exact chainNe impossible.symm
+  exact chainNe (ancestorSameChain h).symm
 
 /-- 右链对象不涉及左链对象。 -/
 theorem crossNoInvolvementReverse (i j : Int) :
     ¬ involves (rightNode i) (leftNode j) := by
   intro h
-  have chainEq := ancestorSameChain h
-  have impossible : Chain.left = Chain.right := by
-    simpa [leftNode, rightNode] using chainEq
-  exact chainNe impossible
+  exact chainNe (ancestorSameChain h)
 
 theorem edgeStep (c : Chain) (n : Int) :
-    edge (⟨c, n + 1⟩ : Node) (⟨c, n⟩ : Node) := by
-  simp [edge]
+    edge (⟨c, n + 1⟩ : Node) (⟨c, n⟩ : Node) :=
+  ⟨rfl, rfl⟩
 
-theorem leftEdge : edge (leftNode (1 : Int)) (leftNode 0) := by
-  simp [edge, leftNode]
+theorem leftEdge : edge (leftNode (1 : Int)) (leftNode 0) :=
+  edgeStep .left 0
 
-theorem rightEdge : edge (rightNode (1 : Int)) (rightNode 0) := by
-  simp [edge, rightNode]
+theorem rightEdge : edge (rightNode (1 : Int)) (rightNode 0) :=
+  edgeStep .right 0
+
+/-- 保留模型中的边定义，直接用 I.3 排除两个方向的跨链直接致因。 -/
+theorem crossNoEdge (i j : Int) :
+    ¬ edge (leftNode i) (rightNode j) ∧ ¬ edge (rightNode j) (leftNode i) :=
+  ⟨p03 a4 a5 (crossDisjoint i j),
+    p03 a4 a5 (fun ⟨a, hr, hl⟩ => crossDisjoint i j ⟨a, hl, hr⟩)⟩
 
 /-- 传递性、全部先因和两条互不相连的链在同一模型中同时成立。 -/
 theorem twoChainWitness :
@@ -117,6 +120,7 @@ theorem twoChainWitness :
     crossDisjoint 0 0, crossNoInvolvement 0 0,
     crossNoInvolvementReverse 0 0⟩
 
+#print axioms chainNe
 #print axioms ancestorSameChain
 #print axioms ancestorTrans
 #print axioms involvesTrans
@@ -128,6 +132,7 @@ theorem twoChainWitness :
 #print axioms edgeStep
 #print axioms leftEdge
 #print axioms rightEdge
+#print axioms crossNoEdge
 #print axioms twoChainWitness
 
 end LeanPhi.Spinoza.Joint.TwoChains
