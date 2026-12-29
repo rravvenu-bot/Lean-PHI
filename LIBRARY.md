@@ -737,9 +737,9 @@
 
 关键词　实体、样态、概念依赖、本性在先
 
-**不能推出**　分开通过、需要和本性优先时，D3、D5 单独不足。局限于在另一物中的概念依赖规则足以得到概念优先，本性优先仍需额外依据。对应缺口已在 S07 的 I.1 登记。
+**不能推出**　分开通过、需要和本性优先时，D3、D5 单独不足。局限于在另一物中的概念依赖规则足以得到概念优先，本性优先仍需额外依据。对应缺口已在 S07 的 I.1 登记。在宽读法下，只要求实体作被通过的对象，规则还可削弱至与概念版 P1 等价。若样态关系必指向实体，两条限制规则等价。
 
-[研读笔记](studies/spinoza-s01.md) · [restrictRule / conceptFromRestricted / natureFromRestricted / separation / reversedPriority](LeanPhi/Spinoza/RestrictedThrough.lean)
+[研读笔记](studies/spinoza-s01.md) · [restrictRule / conceptFromRestricted / natureFromRestricted / separation / reversedPriority](LeanPhi/Spinoza/RestrictedThrough.lean) · [restrictFromRestricted / exactRange / restrictedWhenTyped / restrictedModel](LeanPhi/Spinoza/RestrictedEntity.lean)
 
 <a id="spinoza-ethics-i2"></a>
 
@@ -930,9 +930,9 @@
 
 关键词　共同内容、有限样态、直接致因、无环回溯
 
-**读者追问**　每项记入自身和直接先因的编号，既保留 0 → −1，也让 1 与 −1 毫无共同内容。只从 −1 删去 0 就会与公理 4、5 冲突。若要求涉及关系可传递，链上不再有相异且无共同内容的对象对。
+**读者追问**　每项记入自身和直接先因的编号，既保留 0 → −1，也让 1 与 −1 毫无共同内容。只从 −1 删去 0 就会与公理 4、5 冲突。若要求涉及关系可传递，同一条链上不再有相异且无共同内容的对象对。在两条互不相连的链上，若只计自身和各自链上的全部先因，跨链对象仍能提供 I.3 的非空前件。
 
-[研读笔记](studies/spinoza-s05.md) · [oldContent / admissibleIff / boundaryConflict / separated / compatible / transitiveCollapse / noTransitive / allAncestors](LeanPhi/Spinoza/Joint/ChainContent.lean)
+[研读笔记](studies/spinoza-s05.md) · [oldContent / admissibleIff / boundaryConflict / separated / compatible / transitiveCollapse / noTransitive / allAncestors](LeanPhi/Spinoza/Joint/ChainContent.lean) · [edgeStep / crossDisjoint / crossNoEdge / twoChainWitness](LeanPhi/Spinoza/Joint/TwoChains.lean)
 
 <a id="spinoza-strong"></a>
 

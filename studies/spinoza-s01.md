@@ -1,6 +1,6 @@
 # S01　“通过”在哪些对象上必须意味着“需要”？
 
-[任务 #3](https://github.com/rravvenu-bot/Lean-PHI/issues/3) · [原读法](spinoza-e1p1.md) · [五条新定理](../LeanPhi/Spinoza/RestrictedThrough.lean) · [原典总览](../LIBRARY.md#spinoza-ethics)
+[任务 #3](https://github.com/rravvenu-bot/Lean-PHI/issues/3) · [原读法](spinoza-e1p1.md) · [原有五条定理](../LeanPhi/Spinoza/RestrictedThrough.lean) · [本次增补](../LeanPhi/Spinoza/RestrictedEntity.lean) · [原典总览](../LIBRARY.md#spinoza-ethics)
 
 **已机验证明与反模型，解释待复核。** 把 H1 限制到不同且有内在关系的对象对，概念优先依旧成立。这条规则严格弱于原规则。若本性上的先后另有含义，仍需说明它与概念依赖的关系。
 
@@ -37,3 +37,28 @@
 ## 复验与开放问题
 
 Lean 4.33.1 下依次通过 `lake build`、`lake env lean Audit.lean`、`lake env leanchecker -v LeanPhi`。本模块五条定理的公理依赖均为空。检验只涉及局部重构。若把 H1′ 再限于 y 是实体的情形，能否用一个非实体作 y 分开这两条规则？
+
+## 把被通过的对象限制为实体
+
+**研究者 AlexJuris** · [PR #28](https://github.com/rravvenu-bot/Lean-PHI/pull/28) · [新增 Lean 模块](../LeanPhi/Spinoza/RestrictedEntity.lean)
+
+本节追问 H1′ 与进一步限制后的 H1″ 能否分开。取 H1″ 为
+
+`∀ x y, x ≠ y → Substance r y → r.inheres x y → r.through x y → r.needs x y`。
+
+在概念版 P1 中，`Substance r s` 由 P1 的独立前件提供。D5 的关系式读法给出 `AffectionOf r m s`，即对象相异、内在和通过。H1″ 给出样态需要实体，D3 给出反向不需要。反过来，在 H1″ 的适用范围内，将概念版 P1 用于这对对象，取结论的第一项即得 H1″。`exactRange` 证明这个等价关系。若本性优先另作解释，还需 H2 或其他联系。
+
+三对象模型让每个对象都在 `base` 和 `ghost` 中，且允许通过任意对象被构想。只有与 `base` 相异的对象才需要 `base`，没有其他需要关系。唯一的实体是 `base`。
+
+| x 与 y | 满足 AffectionOf x y | y 是实体 | x 需要 y | 检验 |
+| --- | --- | --- | --- | --- |
+| mode 与 base | 是 | 是 | 是 | P1 有实际前件 |
+| ghost 与 base | 是 | 是 | 是 | P1 的第二个实例 |
+| base 与 ghost | 是 | 否 | 否 | H1′ 失败，H1″ 不适用 |
+| mode 与 ghost | 是 | 否 | 否 | H1′ 的另一失败点 |
+
+`restrictFromRestricted` 证明任意读法中的 H1′ 蕴含 H1″。`restrictedToEntityModel` 和 `unrestrictedFails` 给出相反方向的分离模型。`restrictedModel` 汇合见证和概念版 P1。该模型容许 `base` 与 `ghost` 互相内在，`ghost` 也是 `base` 的样态。若另要求每个 `AffectionOf` 的第二项都是实体，`restrictedWhenTyped` 证明 H1″ 反推 H1′，上述严格差异随之消失。
+
+D5 开头以实体的样态界定这里的对象。I.8 附释二说明样态概念由其所寓者的概念形成，I.15 证明又回引 D5 说明样态离开实体便不能被构想。这些后文有助于衡量宽读法的代价。I.1 证明明引的仍只有 D3 和 D5。分离模型针对研究者补充规则的强弱，I.1 的原有发现仍归 S07。
+
+复核时补充了 `restrictFromRestricted`、`exactRange` 和 `restrictedWhenTyped`。证明修订和笔记整理使用了 AI 辅助。修订版在 Lean 4.33.1 下通过构建、`Audit.lean` 和 `leanchecker`。新增模块 12 条命名定理均无公理依赖。文本归因保留待复核。
