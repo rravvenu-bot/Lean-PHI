@@ -640,6 +640,65 @@
       "verdict": "读者追问",
       "summary": "只爱第三人可反驳读者从爱某个人到爱所有人的推广。原段只举获、臧，未明说此推广，不计作原典缺口。",
       "book": "小取"
+    },
+    {
+      "id": "mozi-shangtong",
+      "title": "墨子·尚同上",
+      "chapter": "尚同上",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本，版本 2200465。对读《尚同中》版本 2200466、《尚同下》版本 2200467 与《墨子閒詁》卷三版本 1161044",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/尚同上",
+      "role": "核心",
+      "location": "《尚同上》天子发政段：“上之所是必皆是之……上有过则规谏之”，对读《尚同中》“尚同义其上”与《尚同下》“尚同一义为政”",
+      "question": "“上之所是必皆是之”与“上有过则规谏之”能否同时成立？“上同”是同于上，还是同于义？",
+      "test": "取一项上以为是而义以为非的事项：按“同于上”读法，下不能有异议；按“同于义”读法，下必有异议并可以规谏。再加入上贤（上之所是即义之所是）的对照模型，比较两种同。",
+      "terms": [
+        "尚同",
+        "上同",
+        "规谏",
+        "义",
+        "同于上",
+        "同于义",
+        "前提冲突",
+        "结果层",
+        "过程层",
+        "分层读法"
+      ],
+      "stage": "formal",
+      "book": "尚同上",
+      "study": "studies/mozi-shangtong.md",
+      "case": "M15",
+      "verdict": "前提冲突",
+      "summary": "同一段发政令并列“上之所是必皆是之”与“上有过则规谏之”。取上以为是而义以为非的事项：下同于义时必有异议，按字面完全同上则不能有异议，两条冲突。上贤时两种同重合，但原文承认上有过，选贤只作一次性安排。另有分层读法 R-C（李金博提出）：第一句管结果（服从命令、一个声音），第二句管过程（可辩驳、可规谏），两层对象不同故可相容，代价是把“是之”读作奉行其令。",
+      "proofs": {
+        "LeanPhi/Mozi/Shangtong.lean": [
+          "conform_not_dissent",
+          "dissent_not_conform",
+          "fault_rightConform_dissent",
+          "fault_rightConform_not_conform",
+          "sage_rightConform_iff_conform",
+          "fault_not_sage",
+          "conform_rightConform_sage",
+          "case_fault",
+          "case_rightConform",
+          "case_dissent",
+          "case_not_conform",
+          "sageCase_sage",
+          "sageCase_conform",
+          "sageCase_rightConform",
+          "sageCase_no_fault",
+          "comply_unique",
+          "fault_rightConform_comply_dissent",
+          "rcCase_fault",
+          "rcCase_rightConform",
+          "rcCase_dissent",
+          "rcCase_not_conform",
+          "rcCase_comply",
+          "comply_not_conform_consistent",
+          "quietCase_conform",
+          "quietCase_not_comply"
+        ]
+      }
     }
   ]
 }

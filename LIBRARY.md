@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 41 · **机验反例** 44 · **未经证明的隐含前提** 22
+**可定位的论证缺口** 42 · **机验反例** 45 · **未经证明的隐含前提** 24
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -371,13 +371,23 @@
 - 未经证明的隐含前提　若乙的观念以这里的意义依赖甲的观念，事物甲和乙之间也必有相应的因果联系。
 - 范围　限明引和逐对双向一致的读法。前向保持可证。附释的一物两种表达另作检验。
 
+### 墨家《墨子·尚同上》 · 《尚同上》天子发政段：“上之所是必皆是之……上有过则规谏之”
+
+把“上之所是必皆是之”与“上有过则规谏之”用于同一事项：上以为是而义以为非，下同于义。　[原文](<https://zh.wikisource.org/zh-hans/墨子/尚同上>) · [笔记](studies/mozi-shangtong.md) · [单元](#mozi-shangtong)（待独立复核）
+
+- 论证缺口　字面读法下，下被要求对上的这一判断完全认同，又因上有过而应有异议并进谏。规谏以异议为必要条件，两条不能同真；原文未给“上有过”时的例外条款。
+- 机验反例　[case_not_conform](LeanPhi/Mozi/Shangtong.lean)
+- 未经证明的隐含前提　上之所是即义之所是（上贤），为“同于义”读法所需；原文只以选贤一次性给出，且自认上有过
+- 未经证明的隐含前提　R-C 分层读法所需：结果层须统一（一个国家只能有一个声音），且“是之／非之”在政令语境下读作奉行其令而非判断认同（李金博提出）
+- 范围　仅在字面读法 R-A（同于上）下成立。同于义读法（《尚同中》“尚同义其上”、《尚同下》“尚同一义为政”）可相容，代价是补入“上之所是即义之所是”；未处理天志与赏罚机制。待独立复核。另有结果／过程分层读法 R-C（李金博提出，见 studies §7 H3）：R1 管结果层服从、R2 管过程层辩驳，可相容，代价是把“是之”读作奉行其令。
+
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1371 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1372 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1287 · **待形式化** 0 · **待独立复核** 84 · **已复核** 0
+**待校读** 1287 · **待形式化** 0 · **待独立复核** 85 · **已复核** 0
 
-**原文、译本或选集** 1228 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1229 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -385,7 +395,7 @@
 
 | 分区 | 体系与专题 | 单元 |
 | --- | ---: | ---: |
-| [先秦诸子与经传](#area-china) | 12 | 109 |
+| [先秦诸子与经传](#area-china) | 12 | 110 |
 | [两汉至清代的经学、玄学与理学](#area-dynasties) | 10 | 96 |
 | [近现代中国、朝鲜半岛、日本与东南亚](#area-east-asia) | 9 | 99 |
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
@@ -413,7 +423,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 14 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming)、[《尚同上》](#mozi-shangtong) | 18 | 15 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -1362,6 +1372,24 @@
 **读者追问**　只爱第三人可反驳读者从爱某个人到爱所有人的推广。原段只举获、臧，未明说此推广，不计作原典缺口。
 
 [研读笔记](studies/mozi-xiaoqu.md) · [universalOfCoverage / coveredPairWitness / thirdPersonCounterexample](LeanPhi/Mozi/Coverage.lean)
+
+<a id="mozi-shangtong"></a>
+
+### M15 《墨子·尚同上》
+
+`mozi-shangtong` · 核心 · **待独立复核**
+
+墨家 · [维基文库《墨子》简体转换本，版本 2200465。对读《尚同中》版本 2200466、《尚同下》版本 2200467 与《墨子閒詁》卷三版本 1161044](<https://zh.wikisource.org/zh-hans/墨子/尚同上>) · 《尚同上》天子发政段：“上之所是必皆是之……上有过则规谏之”，对读《尚同中》“尚同义其上”与《尚同下》“尚同一义为政”
+
+**“上之所是必皆是之”与“上有过则规谏之”能否同时成立？“上同”是同于上，还是同于义？**
+
+取一项上以为是而义以为非的事项：按“同于上”读法，下不能有异议；按“同于义”读法，下必有异议并可以规谏。再加入上贤（上之所是即义之所是）的对照模型，比较两种同。
+
+关键词　尚同、上同、规谏、义、同于上、同于义、前提冲突、结果层、过程层、分层读法
+
+**前提冲突**　同一段发政令并列“上之所是必皆是之”与“上有过则规谏之”。取上以为是而义以为非的事项：下同于义时必有异议，按字面完全同上则不能有异议，两条冲突。上贤时两种同重合，但原文承认上有过，选贤只作一次性安排。另有分层读法 R-C（李金博提出）：第一句管结果（服从命令、一个声音），第二句管过程（可辩驳、可规谏），两层对象不同故可相容，代价是把“是之”读作奉行其令。
+
+[研读笔记](studies/mozi-shangtong.md) · [conform_not_dissent / dissent_not_conform / fault_rightConform_dissent / fault_rightConform_not_conform / sage_rightConform_iff_conform / fault_not_sage / conform_rightConform_sage / case_fault / case_rightConform / case_dissent / case_not_conform / sageCase_sage / sageCase_conform / sageCase_rightConform / sageCase_no_fault / comply_unique / fault_rightConform_comply_dissent / rcCase_fault / rcCase_rightConform / rcCase_dissent / rcCase_not_conform / rcCase_comply / comply_not_conform_consistent / quietCase_conform / quietCase_not_comply](LeanPhi/Mozi/Shangtong.lean)
 
 <a id="names"></a>
 
